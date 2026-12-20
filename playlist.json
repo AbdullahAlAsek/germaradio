@@ -183,5 +183,2006 @@
    "dur": 6.6,
    "cover": "talk"
   }
+ ],
+ "stories": [
+  {
+   "type": "story",
+   "id": "ep001",
+   "ep": 1,
+   "level": "A1",
+   "chapter": 1,
+   "file": "stories/audio/ep001.mp3",
+   "title": {
+    "de": "Ankunft in Hamburg",
+    "en": "Arrival in Hamburg"
+   },
+   "artist": {
+    "de": "Folge 1 · A1 · Neu in Hamburg",
+    "en": "Episode 1 · A1 · New in Hamburg"
+   },
+   "cover": "stories/img/ep001.webp",
+   "dur": 137.4
+  },
+  {
+   "type": "story",
+   "id": "ep002",
+   "ep": 2,
+   "level": "A1",
+   "chapter": 1,
+   "file": "stories/audio/ep002.mp3",
+   "title": {
+    "de": "Die WG im dritten Stock",
+    "en": "The flat share on the third floor"
+   },
+   "artist": {
+    "de": "Folge 2 · A1 · Neu in Hamburg",
+    "en": "Episode 2 · A1 · New in Hamburg"
+   },
+   "cover": "stories/img/ep002.webp",
+   "dur": 165.9
+  },
+  {
+   "type": "story",
+   "id": "ep003",
+   "ep": 3,
+   "level": "A1",
+   "chapter": 1,
+   "file": "stories/audio/ep003.mp3",
+   "title": {
+    "de": "Der erste Tag im Deutschkurs",
+    "en": "The first day of the German course"
+   },
+   "artist": {
+    "de": "Folge 3 · A1 · Neu in Hamburg",
+    "en": "Episode 3 · A1 · New in Hamburg"
+   },
+   "cover": "stories/img/ep003.webp",
+   "dur": 173.9
+  },
+  {
+   "type": "story",
+   "id": "ep004",
+   "ep": 4,
+   "level": "A1",
+   "chapter": 1,
+   "file": "stories/audio/ep004.mp3",
+   "title": {
+    "de": "Nummer siebenundvierzig",
+    "en": "Number forty-seven"
+   },
+   "artist": {
+    "de": "Folge 4 · A1 · Neu in Hamburg",
+    "en": "Episode 4 · A1 · New in Hamburg"
+   },
+   "cover": "stories/img/ep004.webp",
+   "dur": 203.2
+  },
+  {
+   "type": "story",
+   "id": "ep005",
+   "ep": 5,
+   "level": "A1",
+   "chapter": 1,
+   "file": "stories/audio/ep005.mp3",
+   "title": {
+    "de": "Die lange Einkaufsliste",
+    "en": "The long shopping list"
+   },
+   "artist": {
+    "de": "Folge 5 · A1 · Neu in Hamburg",
+    "en": "Episode 5 · A1 · New in Hamburg"
+   },
+   "cover": "stories/img/ep005.webp",
+   "dur": 172.4
+  },
+  {
+   "type": "story",
+   "id": "ep006",
+   "ep": 6,
+   "level": "A1",
+   "chapter": 1,
+   "file": "stories/audio/ep006.mp3",
+   "title": {
+    "de": "Curry für alle",
+    "en": "Curry for everyone"
+   },
+   "artist": {
+    "de": "Folge 6 · A1 · Neu in Hamburg",
+    "en": "Episode 6 · A1 · New in Hamburg"
+   },
+   "cover": "stories/img/ep006.webp",
+   "dur": 186.0
+  },
+  {
+   "type": "story",
+   "id": "ep007",
+   "ep": 7,
+   "level": "A1",
+   "chapter": 1,
+   "file": "stories/audio/ep007.mp3",
+   "title": {
+    "de": "Kuchen bei Frau Hansen",
+    "en": "Cake at Frau Hansen's"
+   },
+   "artist": {
+    "de": "Folge 7 · A1 · Neu in Hamburg",
+    "en": "Episode 7 · A1 · New in Hamburg"
+   },
+   "cover": "stories/img/ep007.webp",
+   "dur": 191.6
+  },
+  {
+   "type": "story",
+   "id": "ep008",
+   "ep": 8,
+   "level": "A1",
+   "chapter": 1,
+   "file": "stories/audio/ep008.mp3",
+   "title": {
+    "de": "Ein Montag voller Verspätung",
+    "en": "A Monday full of delays"
+   },
+   "artist": {
+    "de": "Folge 8 · A1 · Neu in Hamburg",
+    "en": "Episode 8 · A1 · New in Hamburg"
+   },
+   "cover": "stories/img/ep008.webp",
+   "dur": 186.0
+  },
+  {
+   "type": "story",
+   "id": "ep009",
+   "ep": 9,
+   "level": "A1",
+   "chapter": 1,
+   "file": "stories/audio/ep009.mp3",
+   "title": {
+    "de": "Wo ist bitte das Rathaus?",
+    "en": "Where is the town hall, please?"
+   },
+   "artist": {
+    "de": "Folge 9 · A1 · Neu in Hamburg",
+    "en": "Episode 9 · A1 · New in Hamburg"
+   },
+   "cover": "stories/img/ep009.webp",
+   "dur": 195.0
+  },
+  {
+   "type": "story",
+   "id": "ep010",
+   "ep": 10,
+   "level": "A1",
+   "chapter": 1,
+   "file": "stories/audio/ep010.mp3",
+   "title": {
+    "de": "Das Café am Hafen",
+    "en": "The café by the harbour"
+   },
+   "artist": {
+    "de": "Folge 10 · A1 · Neu in Hamburg",
+    "en": "Episode 10 · A1 · New in Hamburg"
+   },
+   "cover": "stories/img/ep010.webp",
+   "dur": 181.9
+  },
+  {
+   "type": "story",
+   "id": "ep011",
+   "ep": 11,
+   "level": "A1",
+   "chapter": 1,
+   "file": "stories/audio/ep011.mp3",
+   "title": {
+    "de": "Was machst du gern?",
+    "en": "What do you like doing?"
+   },
+   "artist": {
+    "de": "Folge 11 · A1 · Neu in Hamburg",
+    "en": "Episode 11 · A1 · New in Hamburg"
+   },
+   "cover": "stories/img/ep011.webp",
+   "dur": 209.5
+  },
+  {
+   "type": "story",
+   "id": "ep012",
+   "ep": 12,
+   "level": "A1",
+   "chapter": 1,
+   "file": "stories/audio/ep012.mp3",
+   "title": {
+    "de": "Ein Sonntag im Museum",
+    "en": "A Sunday at the museum"
+   },
+   "artist": {
+    "de": "Folge 12 · A1 · Neu in Hamburg",
+    "en": "Episode 12 · A1 · New in Hamburg"
+   },
+   "cover": "stories/img/ep012.webp",
+   "dur": 189.6
+  },
+  {
+   "type": "story",
+   "id": "ep013",
+   "ep": 13,
+   "level": "A1",
+   "chapter": 1,
+   "file": "stories/audio/ep013.mp3",
+   "title": {
+    "de": "Ein geheimer Plan",
+    "en": "A secret plan"
+   },
+   "artist": {
+    "de": "Folge 13 · A1 · Neu in Hamburg",
+    "en": "Episode 13 · A1 · New in Hamburg"
+   },
+   "cover": "stories/img/ep013.webp",
+   "dur": 213.7
+  },
+  {
+   "type": "story",
+   "id": "ep014",
+   "ep": 14,
+   "level": "A1",
+   "chapter": 1,
+   "file": "stories/audio/ep014.mp3",
+   "title": {
+    "de": "Überraschung!",
+    "en": "Surprise!"
+   },
+   "artist": {
+    "de": "Folge 14 · A1 · Neu in Hamburg",
+    "en": "Episode 14 · A1 · New in Hamburg"
+   },
+   "cover": "stories/img/ep014.webp",
+   "dur": 219.8
+  },
+  {
+   "type": "story",
+   "id": "ep015",
+   "ep": 15,
+   "level": "A1",
+   "chapter": 1,
+   "file": "stories/audio/ep015.mp3",
+   "title": {
+    "de": "Kopf, Hals und Nase",
+    "en": "Head, throat and nose"
+   },
+   "artist": {
+    "de": "Folge 15 · A1 · Neu in Hamburg",
+    "en": "Episode 15 · A1 · New in Hamburg"
+   },
+   "cover": "stories/img/ep015.webp",
+   "dur": 190.3
+  },
+  {
+   "type": "story",
+   "id": "ep016",
+   "ep": 16,
+   "level": "A1",
+   "chapter": 1,
+   "file": "stories/audio/ep016.mp3",
+   "title": {
+    "de": "Im Wartezimmer",
+    "en": "In the waiting room"
+   },
+   "artist": {
+    "de": "Folge 16 · A1 · Neu in Hamburg",
+    "en": "Episode 16 · A1 · New in Hamburg"
+   },
+   "cover": "stories/img/ep016.webp",
+   "dur": 203.9
+  },
+  {
+   "type": "story",
+   "id": "ep017",
+   "ep": 17,
+   "level": "A1",
+   "chapter": 2,
+   "file": "stories/audio/ep017.mp3",
+   "title": {
+    "de": "Koch gesucht!",
+    "en": "Cook wanted!"
+   },
+   "artist": {
+    "de": "Folge 17 · A1 · Arbeit in Hamburg",
+    "en": "Episode 17 · A1 · Working in Hamburg"
+   },
+   "cover": "stories/img/ep017.webp",
+   "dur": 206.0
+  },
+  {
+   "type": "story",
+   "id": "ep018",
+   "ep": 18,
+   "level": "A1",
+   "chapter": 2,
+   "file": "stories/audio/ep018.mp3",
+   "title": {
+    "de": "Fisch auf Bengalisch",
+    "en": "Fish, Bengali style"
+   },
+   "artist": {
+    "de": "Folge 18 · A1 · Arbeit in Hamburg",
+    "en": "Episode 18 · A1 · Working in Hamburg"
+   },
+   "cover": "stories/img/ep018.webp",
+   "dur": 212.1
+  },
+  {
+   "type": "story",
+   "id": "ep019",
+   "ep": 19,
+   "level": "A1",
+   "chapter": 2,
+   "file": "stories/audio/ep019.mp3",
+   "title": {
+    "de": "Ein Konto und ein Paket",
+    "en": "An account and a parcel"
+   },
+   "artist": {
+    "de": "Folge 19 · A1 · Arbeit in Hamburg",
+    "en": "Episode 19 · A1 · Working in Hamburg"
+   },
+   "cover": "stories/img/ep019.webp",
+   "dur": 209.9
+  },
+  {
+   "type": "story",
+   "id": "ep020",
+   "ep": 20,
+   "level": "A1",
+   "chapter": 2,
+   "file": "stories/audio/ep020.mp3",
+   "title": {
+    "de": "Der Laptop ist tot",
+    "en": "The laptop is dead"
+   },
+   "artist": {
+    "de": "Folge 20 · A1 · Arbeit in Hamburg",
+    "en": "Episode 20 · A1 · Working in Hamburg"
+   },
+   "cover": "stories/img/ep020.webp",
+   "dur": 228.3
+  },
+  {
+   "type": "story",
+   "id": "ep021",
+   "ep": 21,
+   "level": "A1",
+   "chapter": 2,
+   "file": "stories/audio/ep021.mp3",
+   "title": {
+    "de": "Ein Mantel für den Winter",
+    "en": "A coat for the winter"
+   },
+   "artist": {
+    "de": "Folge 21 · A1 · Arbeit in Hamburg",
+    "en": "Episode 21 · A1 · Working in Hamburg"
+   },
+   "cover": "stories/img/ep021.webp",
+   "dur": 198.5
+  },
+  {
+   "type": "story",
+   "id": "ep022",
+   "ep": 22,
+   "level": "A1",
+   "chapter": 2,
+   "file": "stories/audio/ep022.mp3",
+   "title": {
+    "de": "Lena zieht um",
+    "en": "Lena is moving"
+   },
+   "artist": {
+    "de": "Folge 22 · A1 · Arbeit in Hamburg",
+    "en": "Episode 22 · A1 · Working in Hamburg"
+   },
+   "cover": "stories/img/ep022.webp",
+   "dur": 221.7
+  },
+  {
+   "type": "story",
+   "id": "ep023",
+   "ep": 23,
+   "level": "A1",
+   "chapter": 2,
+   "file": "stories/audio/ep023.mp3",
+   "title": {
+    "de": "Jonas will fit werden",
+    "en": "Jonas wants to get fit"
+   },
+   "artist": {
+    "de": "Folge 23 · A1 · Arbeit in Hamburg",
+    "en": "Episode 23 · A1 · Working in Hamburg"
+   },
+   "cover": "stories/img/ep023.webp",
+   "dur": 212.5
+  },
+  {
+   "type": "story",
+   "id": "ep024",
+   "ep": 24,
+   "level": "A1",
+   "chapter": 2,
+   "file": "stories/audio/ep024.mp3",
+   "title": {
+    "de": "Ein Abend in der Elbphilharmonie",
+    "en": "An evening at the Elbphilharmonie"
+   },
+   "artist": {
+    "de": "Folge 24 · A1 · Arbeit in Hamburg",
+    "en": "Episode 24 · A1 · Working in Hamburg"
+   },
+   "cover": "stories/img/ep024.webp",
+   "dur": 192.0
+  },
+  {
+   "type": "story",
+   "id": "ep025",
+   "ep": 25,
+   "level": "A1",
+   "chapter": 2,
+   "file": "stories/audio/ep025.mp3",
+   "title": {
+    "de": "Ausflug an die Ostsee",
+    "en": "A trip to the Baltic Sea"
+   },
+   "artist": {
+    "de": "Folge 25 · A1 · Arbeit in Hamburg",
+    "en": "Episode 25 · A1 · Working in Hamburg"
+   },
+   "cover": "stories/img/ep025.webp",
+   "dur": 211.6
+  },
+  {
+   "type": "story",
+   "id": "ep026",
+   "ep": 26,
+   "level": "A1",
+   "chapter": 2,
+   "file": "stories/audio/ep026.mp3",
+   "title": {
+    "de": "Lernen in der Bibliothek",
+    "en": "Studying in the library"
+   },
+   "artist": {
+    "de": "Folge 26 · A1 · Arbeit in Hamburg",
+    "en": "Episode 26 · A1 · Working in Hamburg"
+   },
+   "cover": "stories/img/ep026.webp",
+   "dur": 217.3
+  },
+  {
+   "type": "story",
+   "id": "ep027",
+   "ep": 27,
+   "level": "A1",
+   "chapter": 2,
+   "file": "stories/audio/ep027.mp3",
+   "title": {
+    "de": "Hafengeburtstag",
+    "en": "The harbour's birthday"
+   },
+   "artist": {
+    "de": "Folge 27 · A1 · Arbeit in Hamburg",
+    "en": "Episode 27 · A1 · Working in Hamburg"
+   },
+   "cover": "stories/img/ep027.webp",
+   "dur": 219.2
+  },
+  {
+   "type": "story",
+   "id": "ep028",
+   "ep": 28,
+   "level": "A1",
+   "chapter": 2,
+   "file": "stories/audio/ep028.mp3",
+   "title": {
+    "de": "Ein Film im „Zum Anker“",
+    "en": "A film at the \"Zum Anker\""
+   },
+   "artist": {
+    "de": "Folge 28 · A1 · Arbeit in Hamburg",
+    "en": "Episode 28 · A1 · Working in Hamburg"
+   },
+   "cover": "stories/img/ep028.webp",
+   "dur": 237.8
+  },
+  {
+   "type": "story",
+   "id": "ep029",
+   "ep": 29,
+   "level": "A1",
+   "chapter": 2,
+   "file": "stories/audio/ep029.mp3",
+   "title": {
+    "de": "Ein schwerer Freitag",
+    "en": "A hard Friday"
+   },
+   "artist": {
+    "de": "Folge 29 · A1 · Arbeit in Hamburg",
+    "en": "Episode 29 · A1 · Working in Hamburg"
+   },
+   "cover": "stories/img/ep029.webp",
+   "dur": 200.9
+  },
+  {
+   "type": "story",
+   "id": "ep030",
+   "ep": 30,
+   "level": "A1",
+   "chapter": 2,
+   "file": "stories/audio/ep030.mp3",
+   "title": {
+    "de": "Lenas Eltern",
+    "en": "Lena's parents"
+   },
+   "artist": {
+    "de": "Folge 30 · A1 · Arbeit in Hamburg",
+    "en": "Episode 30 · A1 · Working in Hamburg"
+   },
+   "cover": "stories/img/ep030.webp",
+   "dur": 224.1
+  },
+  {
+   "type": "story",
+   "id": "ep031",
+   "ep": 31,
+   "level": "A1",
+   "chapter": 2,
+   "file": "stories/audio/ep031.mp3",
+   "title": {
+    "de": "Zwischen zwei Stockwerken",
+    "en": "Between two floors"
+   },
+   "artist": {
+    "de": "Folge 31 · A1 · Arbeit in Hamburg",
+    "en": "Episode 31 · A1 · Working in Hamburg"
+   },
+   "cover": "stories/img/ep031.webp",
+   "dur": 255.1
+  },
+  {
+   "type": "story",
+   "id": "ep032",
+   "ep": 32,
+   "level": "A1",
+   "chapter": 2,
+   "file": "stories/audio/ep032.mp3",
+   "title": {
+    "de": "Die Prüfung",
+    "en": "The exam"
+   },
+   "artist": {
+    "de": "Folge 32 · A1 · Arbeit in Hamburg",
+    "en": "Episode 32 · A1 · Working in Hamburg"
+   },
+   "cover": "stories/img/ep032.webp",
+   "dur": 238.6
+  },
+  {
+   "type": "story",
+   "id": "ep033",
+   "ep": 33,
+   "level": "A1",
+   "chapter": 2,
+   "file": "stories/audio/ep033.mp3",
+   "title": {
+    "de": "Der Stadtlauf",
+    "en": "The city run"
+   },
+   "artist": {
+    "de": "Folge 33 · A1 · Arbeit in Hamburg",
+    "en": "Episode 33 · A1 · Working in Hamburg"
+   },
+   "cover": "stories/img/ep033.webp",
+   "dur": 219.9
+  },
+  {
+   "type": "story",
+   "id": "ep034",
+   "ep": 34,
+   "level": "A1",
+   "chapter": 2,
+   "file": "stories/audio/ep034.mp3",
+   "title": {
+    "de": "Das Straßenfest",
+    "en": "The street festival"
+   },
+   "artist": {
+    "de": "Folge 34 · A1 · Arbeit in Hamburg",
+    "en": "Episode 34 · A1 · Working in Hamburg"
+   },
+   "cover": "stories/img/ep034.webp",
+   "dur": 195.3
+  },
+  {
+   "type": "story",
+   "id": "ep035",
+   "ep": 35,
+   "level": "A1",
+   "chapter": 2,
+   "file": "stories/audio/ep035.mp3",
+   "title": {
+    "de": "Ein Brief und eine Nachricht",
+    "en": "A letter and some news"
+   },
+   "artist": {
+    "de": "Folge 35 · A1 · Arbeit in Hamburg",
+    "en": "Episode 35 · A1 · Working in Hamburg"
+   },
+   "cover": "stories/img/ep035.webp",
+   "dur": 249.5
+  },
+  {
+   "type": "story",
+   "id": "ep036",
+   "ep": 36,
+   "level": "A2",
+   "chapter": 3,
+   "file": "stories/audio/ep036.mp3",
+   "title": {
+    "de": "Die Feier im Hafenblick",
+    "en": "The party at the Hafenblick"
+   },
+   "artist": {
+    "de": "Folge 36 · A2 · Nila in Hamburg",
+    "en": "Episode 36 · A2 · Nila in Hamburg"
+   },
+   "cover": "stories/img/ep036.webp",
+   "dur": 255.1
+  },
+  {
+   "type": "story",
+   "id": "ep037",
+   "ep": 37,
+   "level": "A2",
+   "chapter": 3,
+   "file": "stories/audio/ep037.mp3",
+   "title": {
+    "de": "Elifs Entscheidung",
+    "en": "Elif's decision"
+   },
+   "artist": {
+    "de": "Folge 37 · A2 · Nila in Hamburg",
+    "en": "Episode 37 · A2 · Nila in Hamburg"
+   },
+   "cover": "stories/img/ep037.webp",
+   "dur": 271.6
+  },
+  {
+   "type": "story",
+   "id": "ep038",
+   "ep": 38,
+   "level": "A2",
+   "chapter": 3,
+   "file": "stories/audio/ep038.mp3",
+   "title": {
+    "de": "Ein Zimmer ist frei",
+    "en": "A room is free"
+   },
+   "artist": {
+    "de": "Folge 38 · A2 · Nila in Hamburg",
+    "en": "Episode 38 · A2 · Nila in Hamburg"
+   },
+   "cover": "stories/img/ep038.webp",
+   "dur": 258.2
+  },
+  {
+   "type": "story",
+   "id": "ep039",
+   "ep": 39,
+   "level": "A2",
+   "chapter": 3,
+   "file": "stories/audio/ep039.mp3",
+   "title": {
+    "de": "Nila kommt",
+    "en": "Nila arrives"
+   },
+   "artist": {
+    "de": "Folge 39 · A2 · Nila in Hamburg",
+    "en": "Episode 39 · A2 · Nila in Hamburg"
+   },
+   "cover": "stories/img/ep039.webp",
+   "dur": 313.8
+  },
+  {
+   "type": "story",
+   "id": "ep040",
+   "ep": 40,
+   "level": "A2",
+   "chapter": 3,
+   "file": "stories/audio/ep040.mp3",
+   "title": {
+    "de": "Erste Schritte",
+    "en": "First steps"
+   },
+   "artist": {
+    "de": "Folge 40 · A2 · Nila in Hamburg",
+    "en": "Episode 40 · A2 · Nila in Hamburg"
+   },
+   "cover": "stories/img/ep040.webp",
+   "dur": 312.9
+  },
+  {
+   "type": "story",
+   "id": "ep041",
+   "ep": 41,
+   "level": "A2",
+   "chapter": 3,
+   "file": "stories/audio/ep041.mp3",
+   "title": {
+    "de": "Shoppen mit Nila",
+    "en": "Shopping with Nila"
+   },
+   "artist": {
+    "de": "Folge 41 · A2 · Nila in Hamburg",
+    "en": "Episode 41 · A2 · Nila in Hamburg"
+   },
+   "cover": "stories/img/ep041.webp",
+   "dur": 281.2
+  },
+  {
+   "type": "story",
+   "id": "ep042",
+   "ep": 42,
+   "level": "A2",
+   "chapter": 3,
+   "file": "stories/audio/ep042.mp3",
+   "title": {
+    "de": "Meinungen",
+    "en": "Opinions"
+   },
+   "artist": {
+    "de": "Folge 42 · A2 · Nila in Hamburg",
+    "en": "Episode 42 · A2 · Nila in Hamburg"
+   },
+   "cover": "stories/img/ep042.webp",
+   "dur": 278.4
+  },
+  {
+   "type": "story",
+   "id": "ep043",
+   "ep": 43,
+   "level": "A2",
+   "chapter": 3,
+   "file": "stories/audio/ep043.mp3",
+   "title": {
+    "de": "Anruf aus Zürich",
+    "en": "A call from Zurich"
+   },
+   "artist": {
+    "de": "Folge 43 · A2 · Nila in Hamburg",
+    "en": "Episode 43 · A2 · Nila in Hamburg"
+   },
+   "cover": "stories/img/ep043.webp",
+   "dur": 265.1
+  },
+  {
+   "type": "story",
+   "id": "ep044",
+   "ep": 44,
+   "level": "A2",
+   "chapter": 3,
+   "file": "stories/audio/ep044.mp3",
+   "title": {
+    "de": "Im Schrebergarten",
+    "en": "In the allotment"
+   },
+   "artist": {
+    "de": "Folge 44 · A2 · Nila in Hamburg",
+    "en": "Episode 44 · A2 · Nila in Hamburg"
+   },
+   "cover": "stories/img/ep044.webp",
+   "dur": 317.2
+  },
+  {
+   "type": "story",
+   "id": "ep045",
+   "ep": 45,
+   "level": "A2",
+   "chapter": 3,
+   "file": "stories/audio/ep045.mp3",
+   "title": {
+    "de": "Renovieren",
+    "en": "Renovating"
+   },
+   "artist": {
+    "de": "Folge 45 · A2 · Nila in Hamburg",
+    "en": "Episode 45 · A2 · Nila in Hamburg"
+   },
+   "cover": "stories/img/ep045.webp",
+   "dur": 287.0
+  },
+  {
+   "type": "story",
+   "id": "ep046",
+   "ep": 46,
+   "level": "A2",
+   "chapter": 3,
+   "file": "stories/audio/ep046.mp3",
+   "title": {
+    "de": "Der Kochkurs",
+    "en": "The cooking class"
+   },
+   "artist": {
+    "de": "Folge 46 · A2 · Nila in Hamburg",
+    "en": "Episode 46 · A2 · Nila in Hamburg"
+   },
+   "cover": "stories/img/ep046.webp",
+   "dur": 253.9
+  },
+  {
+   "type": "story",
+   "id": "ep047",
+   "ep": 47,
+   "level": "A2",
+   "chapter": 3,
+   "file": "stories/audio/ep047.mp3",
+   "title": {
+    "de": "Laterne, Laterne",
+    "en": "Lantern, lantern"
+   },
+   "artist": {
+    "de": "Folge 47 · A2 · Nila in Hamburg",
+    "en": "Episode 47 · A2 · Nila in Hamburg"
+   },
+   "cover": "stories/img/ep047.webp",
+   "dur": 298.5
+  },
+  {
+   "type": "story",
+   "id": "ep048",
+   "ep": 48,
+   "level": "A2",
+   "chapter": 3,
+   "file": "stories/audio/ep048.mp3",
+   "title": {
+    "de": "Auf dem Wochenmarkt",
+    "en": "At the weekly market"
+   },
+   "artist": {
+    "de": "Folge 48 · A2 · Nila in Hamburg",
+    "en": "Episode 48 · A2 · Nila in Hamburg"
+   },
+   "cover": "stories/img/ep048.webp",
+   "dur": 295.8
+  },
+  {
+   "type": "story",
+   "id": "ep049",
+   "ep": 49,
+   "level": "A2",
+   "chapter": 3,
+   "file": "stories/audio/ep049.mp3",
+   "title": {
+    "de": "Im Tierpark",
+    "en": "At the zoo"
+   },
+   "artist": {
+    "de": "Folge 49 · A2 · Nila in Hamburg",
+    "en": "Episode 49 · A2 · Nila in Hamburg"
+   },
+   "cover": "stories/img/ep049.webp",
+   "dur": 279.1
+  },
+  {
+   "type": "story",
+   "id": "ep050",
+   "ep": 50,
+   "level": "A2",
+   "chapter": 3,
+   "file": "stories/audio/ep050.mp3",
+   "title": {
+    "de": "Zwei kleine Mitbewohner",
+    "en": "Two little flatmates"
+   },
+   "artist": {
+    "de": "Folge 50 · A2 · Nila in Hamburg",
+    "en": "Episode 50 · A2 · Nila in Hamburg"
+   },
+   "cover": "stories/img/ep050.webp",
+   "dur": 271.4
+  },
+  {
+   "type": "story",
+   "id": "ep051",
+   "ep": 51,
+   "level": "A2",
+   "chapter": 3,
+   "file": "stories/audio/ep051.mp3",
+   "title": {
+    "de": "Die Premiere",
+    "en": "The premiere"
+   },
+   "artist": {
+    "de": "Folge 51 · A2 · Nila in Hamburg",
+    "en": "Episode 51 · A2 · Nila in Hamburg"
+   },
+   "cover": "stories/img/ep051.webp",
+   "dur": 245.8
+  },
+  {
+   "type": "story",
+   "id": "ep052",
+   "ep": 52,
+   "level": "A2",
+   "chapter": 3,
+   "file": "stories/audio/ep052.mp3",
+   "title": {
+    "de": "Glatteis",
+    "en": "Black ice"
+   },
+   "artist": {
+    "de": "Folge 52 · A2 · Nila in Hamburg",
+    "en": "Episode 52 · A2 · Nila in Hamburg"
+   },
+   "cover": "stories/img/ep052.webp",
+   "dur": 302.9
+  },
+  {
+   "type": "story",
+   "id": "ep053",
+   "ep": 53,
+   "level": "A2",
+   "chapter": 3,
+   "file": "stories/audio/ep053.mp3",
+   "title": {
+    "de": "Feuer im vierten Stock",
+    "en": "Fire on the fourth floor"
+   },
+   "artist": {
+    "de": "Folge 53 · A2 · Nila in Hamburg",
+    "en": "Episode 53 · A2 · Nila in Hamburg"
+   },
+   "cover": "stories/img/ep053.webp",
+   "dur": 279.2
+  },
+  {
+   "type": "story",
+   "id": "ep054",
+   "ep": 54,
+   "level": "A2",
+   "chapter": 3,
+   "file": "stories/audio/ep054.mp3",
+   "title": {
+    "de": "Das Fahrrad ist weg",
+    "en": "The bike is gone"
+   },
+   "artist": {
+    "de": "Folge 54 · A2 · Nila in Hamburg",
+    "en": "Episode 54 · A2 · Nila in Hamburg"
+   },
+   "cover": "stories/img/ep054.webp",
+   "dur": 270.1
+  },
+  {
+   "type": "story",
+   "id": "ep055",
+   "ep": 55,
+   "level": "A2",
+   "chapter": 3,
+   "file": "stories/audio/ep055.mp3",
+   "title": {
+    "de": "Die Dolmetscherin",
+    "en": "The interpreter"
+   },
+   "artist": {
+    "de": "Folge 55 · A2 · Nila in Hamburg",
+    "en": "Episode 55 · A2 · Nila in Hamburg"
+   },
+   "cover": "stories/img/ep055.webp",
+   "dur": 268.7
+  },
+  {
+   "type": "story",
+   "id": "ep056",
+   "ep": 56,
+   "level": "A2",
+   "chapter": 3,
+   "file": "stories/audio/ep056.mp3",
+   "title": {
+    "de": "Ein Wochenende in Berlin",
+    "en": "A weekend in Berlin"
+   },
+   "artist": {
+    "de": "Folge 56 · A2 · Nila in Hamburg",
+    "en": "Episode 56 · A2 · Nila in Hamburg"
+   },
+   "cover": "stories/img/ep056.webp",
+   "dur": 282.4
+  },
+  {
+   "type": "story",
+   "id": "ep057",
+   "ep": 57,
+   "level": "A2",
+   "chapter": 4,
+   "file": "stories/audio/ep057.mp3",
+   "title": {
+    "de": "Die Weihnachtsfeier",
+    "en": "The Christmas party"
+   },
+   "artist": {
+    "de": "Folge 57 · A2 · Winter in Hamburg",
+    "en": "Episode 57 · A2 · Winter in Hamburg"
+   },
+   "cover": "stories/img/ep057.webp",
+   "dur": 243.6
+  },
+  {
+   "type": "story",
+   "id": "ep058",
+   "ep": 58,
+   "level": "A2",
+   "chapter": 4,
+   "file": "stories/audio/ep058.mp3",
+   "title": {
+    "de": "Heiligabend",
+    "en": "Christmas Eve"
+   },
+   "artist": {
+    "de": "Folge 58 · A2 · Winter in Hamburg",
+    "en": "Episode 58 · A2 · Winter in Hamburg"
+   },
+   "cover": "stories/img/ep058.webp",
+   "dur": 279.0
+  },
+  {
+   "type": "story",
+   "id": "ep059",
+   "ep": 59,
+   "level": "A2",
+   "chapter": 4,
+   "file": "stories/audio/ep059.mp3",
+   "title": {
+    "de": "Gute Vorsätze",
+    "en": "Good resolutions"
+   },
+   "artist": {
+    "de": "Folge 59 · A2 · Winter in Hamburg",
+    "en": "Episode 59 · A2 · Winter in Hamburg"
+   },
+   "cover": "stories/img/ep059.webp",
+   "dur": 297.6
+  },
+  {
+   "type": "story",
+   "id": "ep060",
+   "ep": 60,
+   "level": "A2",
+   "chapter": 4,
+   "file": "stories/audio/ep060.mp3",
+   "title": {
+    "de": "Schnee in Tirol",
+    "en": "Snow in Tyrol"
+   },
+   "artist": {
+    "de": "Folge 60 · A2 · Winter in Hamburg",
+    "en": "Episode 60 · A2 · Winter in Hamburg"
+   },
+   "cover": "stories/img/ep060.webp",
+   "dur": 326.5
+  },
+  {
+   "type": "story",
+   "id": "ep061",
+   "ep": 61,
+   "level": "A2",
+   "chapter": 4,
+   "file": "stories/audio/ep061.mp3",
+   "title": {
+    "de": "Der große Auftrag",
+    "en": "The big order"
+   },
+   "artist": {
+    "de": "Folge 61 · A2 · Winter in Hamburg",
+    "en": "Episode 61 · A2 · Winter in Hamburg"
+   },
+   "cover": "stories/img/ep061.webp",
+   "dur": 288.1
+  },
+  {
+   "type": "story",
+   "id": "ep062",
+   "ep": 62,
+   "level": "A2",
+   "chapter": 4,
+   "file": "stories/audio/ep062.mp3",
+   "title": {
+    "de": "Vorstellungsgespräche",
+    "en": "Job interviews"
+   },
+   "artist": {
+    "de": "Folge 62 · A2 · Winter in Hamburg",
+    "en": "Episode 62 · A2 · Winter in Hamburg"
+   },
+   "cover": "stories/img/ep062.webp",
+   "dur": 257.9
+  },
+  {
+   "type": "story",
+   "id": "ep063",
+   "ep": 63,
+   "level": "A2",
+   "chapter": 4,
+   "file": "stories/audio/ep063.mp3",
+   "title": {
+    "de": "Die Vernissage",
+    "en": "The private view"
+   },
+   "artist": {
+    "de": "Folge 63 · A2 · Winter in Hamburg",
+    "en": "Episode 63 · A2 · Winter in Hamburg"
+   },
+   "cover": "stories/img/ep063.webp",
+   "dur": 271.6
+  },
+  {
+   "type": "story",
+   "id": "ep064",
+   "ep": 64,
+   "level": "A2",
+   "chapter": 4,
+   "file": "stories/audio/ep064.mp3",
+   "title": {
+    "de": "Die Hochzeit",
+    "en": "The wedding"
+   },
+   "artist": {
+    "de": "Folge 64 · A2 · Winter in Hamburg",
+    "en": "Episode 64 · A2 · Winter in Hamburg"
+   },
+   "cover": "stories/img/ep064.webp",
+   "dur": 248.6
+  },
+  {
+   "type": "story",
+   "id": "ep065",
+   "ep": 65,
+   "level": "A2",
+   "chapter": 4,
+   "file": "stories/audio/ep065.mp3",
+   "title": {
+    "de": "Ein Traum auf vier Rädern",
+    "en": "A dream on four wheels"
+   },
+   "artist": {
+    "de": "Folge 65 · A2 · Winter in Hamburg",
+    "en": "Episode 65 · A2 · Winter in Hamburg"
+   },
+   "cover": "stories/img/ep065.webp",
+   "dur": 251.8
+  },
+  {
+   "type": "story",
+   "id": "ep066",
+   "ep": 66,
+   "level": "A2",
+   "chapter": 4,
+   "file": "stories/audio/ep066.mp3",
+   "title": {
+    "de": "Die Fahrschule",
+    "en": "Driving school"
+   },
+   "artist": {
+    "de": "Folge 66 · A2 · Winter in Hamburg",
+    "en": "Episode 66 · A2 · Winter in Hamburg"
+   },
+   "cover": "stories/img/ep066.webp",
+   "dur": 279.7
+  },
+  {
+   "type": "story",
+   "id": "ep067",
+   "ep": 67,
+   "level": "A2",
+   "chapter": 4,
+   "file": "stories/audio/ep067.mp3",
+   "title": {
+    "de": "Im Stadion",
+    "en": "At the stadium"
+   },
+   "artist": {
+    "de": "Folge 67 · A2 · Winter in Hamburg",
+    "en": "Episode 67 · A2 · Winter in Hamburg"
+   },
+   "cover": "stories/img/ep067.webp",
+   "dur": 284.6
+  },
+  {
+   "type": "story",
+   "id": "ep068",
+   "ep": 68,
+   "level": "A2",
+   "chapter": 4,
+   "file": "stories/audio/ep068.mp3",
+   "title": {
+    "de": "Elif kommt zurück",
+    "en": "Elif comes back"
+   },
+   "artist": {
+    "de": "Folge 68 · A2 · Winter in Hamburg",
+    "en": "Episode 68 · A2 · Winter in Hamburg"
+   },
+   "cover": "stories/img/ep068.webp",
+   "dur": 288.2
+  },
+  {
+   "type": "story",
+   "id": "ep069",
+   "ep": 69,
+   "level": "B1",
+   "chapter": 5,
+   "file": "stories/audio/ep069.mp3",
+   "title": {
+    "de": "Der Plan",
+    "en": "The plan"
+   },
+   "artist": {
+    "de": "Folge 69 · B1 · Curry im Regen",
+    "en": "Episode 69 · B1 · Curry in the Rain"
+   },
+   "cover": "stories/img/ep069.webp",
+   "dur": 303.6
+  },
+  {
+   "type": "story",
+   "id": "ep070",
+   "ep": 70,
+   "level": "B1",
+   "chapter": 5,
+   "file": "stories/audio/ep070.mp3",
+   "title": {
+    "de": "Ein alter Lieferwagen",
+    "en": "An old van"
+   },
+   "artist": {
+    "de": "Folge 70 · B1 · Curry im Regen",
+    "en": "Episode 70 · B1 · Curry in the Rain"
+   },
+   "cover": "stories/img/ep070.webp",
+   "dur": 309.8
+  },
+  {
+   "type": "story",
+   "id": "ep071",
+   "ep": 71,
+   "level": "B1",
+   "chapter": 5,
+   "file": "stories/audio/ep071.mp3",
+   "title": {
+    "de": "In der Werkstatt",
+    "en": "In the workshop"
+   },
+   "artist": {
+    "de": "Folge 71 · B1 · Curry im Regen",
+    "en": "Episode 71 · B1 · Curry in the Rain"
+   },
+   "cover": "stories/img/ep071.webp",
+   "dur": 306.6
+  },
+  {
+   "type": "story",
+   "id": "ep072",
+   "ep": 72,
+   "level": "B1",
+   "chapter": 5,
+   "file": "stories/audio/ep072.mp3",
+   "title": {
+    "de": "Drei Ämter und ein Stempel",
+    "en": "Three offices and a stamp"
+   },
+   "artist": {
+    "de": "Folge 72 · B1 · Curry im Regen",
+    "en": "Episode 72 · B1 · Curry in the Rain"
+   },
+   "cover": "stories/img/ep072.webp",
+   "dur": 333.3
+  },
+  {
+   "type": "story",
+   "id": "ep073",
+   "ep": 73,
+   "level": "B1",
+   "chapter": 5,
+   "file": "stories/audio/ep073.mp3",
+   "title": {
+    "de": "Die Speisekarte",
+    "en": "The menu"
+   },
+   "artist": {
+    "de": "Folge 73 · B1 · Curry im Regen",
+    "en": "Episode 73 · B1 · Curry in the Rain"
+   },
+   "cover": "stories/img/ep073.webp",
+   "dur": 294.8
+  },
+  {
+   "type": "story",
+   "id": "ep074",
+   "ep": 74,
+   "level": "B1",
+   "chapter": 5,
+   "file": "stories/audio/ep074.mp3",
+   "title": {
+    "de": "Hundert Herzen",
+    "en": "A hundred hearts"
+   },
+   "artist": {
+    "de": "Folge 74 · B1 · Curry im Regen",
+    "en": "Episode 74 · B1 · Curry in the Rain"
+   },
+   "cover": "stories/img/ep074.webp",
+   "dur": 328.3
+  },
+  {
+   "type": "story",
+   "id": "ep075",
+   "ep": 75,
+   "level": "B1",
+   "chapter": 5,
+   "file": "stories/audio/ep075.mp3",
+   "title": {
+    "de": "Der erste Tag",
+    "en": "The first day"
+   },
+   "artist": {
+    "de": "Folge 75 · B1 · Curry im Regen",
+    "en": "Episode 75 · B1 · Curry in the Rain"
+   },
+   "cover": "stories/img/ep075.webp",
+   "dur": 278.4
+  },
+  {
+   "type": "story",
+   "id": "ep076",
+   "ep": 76,
+   "level": "B1",
+   "chapter": 5,
+   "file": "stories/audio/ep076.mp3",
+   "title": {
+    "de": "Ein schlechter Tag",
+    "en": "A bad day"
+   },
+   "artist": {
+    "de": "Folge 76 · B1 · Curry im Regen",
+    "en": "Episode 76 · B1 · Curry in the Rain"
+   },
+   "cover": "stories/img/ep076.webp",
+   "dur": 335.2
+  },
+  {
+   "type": "story",
+   "id": "ep077",
+   "ep": 77,
+   "level": "B1",
+   "chapter": 5,
+   "file": "stories/audio/ep077.mp3",
+   "title": {
+    "de": "Am Fluss",
+    "en": "By the river"
+   },
+   "artist": {
+    "de": "Folge 77 · B1 · Curry im Regen",
+    "en": "Episode 77 · B1 · Curry in the Rain"
+   },
+   "cover": "stories/img/ep077.webp",
+   "dur": 286.6
+  },
+  {
+   "type": "story",
+   "id": "ep078",
+   "ep": 78,
+   "level": "B1",
+   "chapter": 5,
+   "file": "stories/audio/ep078.mp3",
+   "title": {
+    "de": "Auf dem Bauernhof",
+    "en": "On the farm"
+   },
+   "artist": {
+    "de": "Folge 78 · B1 · Curry im Regen",
+    "en": "Episode 78 · B1 · Curry in the Rain"
+   },
+   "cover": "stories/img/ep078.webp",
+   "dur": 293.9
+  },
+  {
+   "type": "story",
+   "id": "ep079",
+   "ep": 79,
+   "level": "B1",
+   "chapter": 5,
+   "file": "stories/audio/ep079.mp3",
+   "title": {
+    "de": "An der Ostsee",
+    "en": "At the Baltic Sea"
+   },
+   "artist": {
+    "de": "Folge 79 · B1 · Curry im Regen",
+    "en": "Episode 79 · B1 · Curry in the Rain"
+   },
+   "cover": "stories/img/ep079.webp",
+   "dur": 318.4
+  },
+  {
+   "type": "story",
+   "id": "ep080",
+   "ep": 80,
+   "level": "B1",
+   "chapter": 5,
+   "file": "stories/audio/ep080.mp3",
+   "title": {
+    "de": "Gewitter am See",
+    "en": "Thunderstorm at the lake"
+   },
+   "artist": {
+    "de": "Folge 80 · B1 · Curry im Regen",
+    "en": "Episode 80 · B1 · Curry in the Rain"
+   },
+   "cover": "stories/img/ep080.webp",
+   "dur": 297.5
+  },
+  {
+   "type": "story",
+   "id": "ep081",
+   "ep": 81,
+   "level": "B1",
+   "chapter": 5,
+   "file": "stories/audio/ep081.mp3",
+   "title": {
+    "de": "Das Kochbuch",
+    "en": "The cookbook"
+   },
+   "artist": {
+    "de": "Folge 81 · B1 · Curry im Regen",
+    "en": "Episode 81 · B1 · Curry in the Rain"
+   },
+   "cover": "stories/img/ep081.webp",
+   "dur": 290.7
+  },
+  {
+   "type": "story",
+   "id": "ep082",
+   "ep": 82,
+   "level": "B1",
+   "chapter": 5,
+   "file": "stories/audio/ep082.mp3",
+   "title": {
+    "de": "Die Nacht im Februar",
+    "en": "The night in February"
+   },
+   "artist": {
+    "de": "Folge 82 · B1 · Curry im Regen",
+    "en": "Episode 82 · B1 · Curry in the Rain"
+   },
+   "cover": "stories/img/ep082.webp",
+   "dur": 308.1
+  },
+  {
+   "type": "story",
+   "id": "ep083",
+   "ep": 83,
+   "level": "B1",
+   "chapter": 5,
+   "file": "stories/audio/ep083.mp3",
+   "title": {
+    "de": "Eine offene Autotür",
+    "en": "An open car door"
+   },
+   "artist": {
+    "de": "Folge 83 · B1 · Curry im Regen",
+    "en": "Episode 83 · B1 · Curry in the Rain"
+   },
+   "cover": "stories/img/ep083.webp",
+   "dur": 326.1
+  },
+  {
+   "type": "story",
+   "id": "ep084",
+   "ep": 84,
+   "level": "B1",
+   "chapter": 5,
+   "file": "stories/audio/ep084.mp3",
+   "title": {
+    "de": "Besuch aus Dhaka",
+    "en": "Visitors from Dhaka"
+   },
+   "artist": {
+    "de": "Folge 84 · B1 · Curry im Regen",
+    "en": "Episode 84 · B1 · Curry in the Rain"
+   },
+   "cover": "stories/img/ep084.webp",
+   "dur": 319.4
+  },
+  {
+   "type": "story",
+   "id": "ep085",
+   "ep": 85,
+   "level": "B1",
+   "chapter": 5,
+   "file": "stories/audio/ep085.mp3",
+   "title": {
+    "de": "Zwei Familien auf einem Schiff",
+    "en": "Two families on one boat"
+   },
+   "artist": {
+    "de": "Folge 85 · B1 · Curry im Regen",
+    "en": "Episode 85 · B1 · Curry in the Rain"
+   },
+   "cover": "stories/img/ep085.webp",
+   "dur": 281.8
+  },
+  {
+   "type": "story",
+   "id": "ep086",
+   "ep": 86,
+   "level": "B1",
+   "chapter": 5,
+   "file": "stories/audio/ep086.mp3",
+   "title": {
+    "de": "Der Streit",
+    "en": "The argument"
+   },
+   "artist": {
+    "de": "Folge 86 · B1 · Curry im Regen",
+    "en": "Episode 86 · B1 · Curry in the Rain"
+   },
+   "cover": "stories/img/ep086.webp",
+   "dur": 326.6
+  },
+  {
+   "type": "story",
+   "id": "ep087",
+   "ep": 87,
+   "level": "B1",
+   "chapter": 5,
+   "file": "stories/audio/ep087.mp3",
+   "title": {
+    "de": "Der goldene Löffel",
+    "en": "The golden spoon"
+   },
+   "artist": {
+    "de": "Folge 87 · B1 · Curry im Regen",
+    "en": "Episode 87 · B1 · Curry in the Rain"
+   },
+   "cover": "stories/img/ep087.webp",
+   "dur": 307.9
+  },
+  {
+   "type": "story",
+   "id": "ep088",
+   "ep": 88,
+   "level": "B1",
+   "chapter": 5,
+   "file": "stories/audio/ep088.mp3",
+   "title": {
+    "de": "Das Finale",
+    "en": "The final"
+   },
+   "artist": {
+    "de": "Folge 88 · B1 · Curry im Regen",
+    "en": "Episode 88 · B1 · Curry in the Rain"
+   },
+   "cover": "stories/img/ep088.webp",
+   "dur": 316.6
+  },
+  {
+   "type": "story",
+   "id": "ep089",
+   "ep": 89,
+   "level": "B1",
+   "chapter": 5,
+   "file": "stories/audio/ep089.mp3",
+   "title": {
+    "de": "Montags in Paris",
+    "en": "Mondays in Paris"
+   },
+   "artist": {
+    "de": "Folge 89 · B1 · Curry im Regen",
+    "en": "Episode 89 · B1 · Curry in the Rain"
+   },
+   "cover": "stories/img/ep089.webp",
+   "dur": 302.5
+  },
+  {
+   "type": "story",
+   "id": "ep090",
+   "ep": 90,
+   "level": "B1",
+   "chapter": 6,
+   "file": "stories/audio/ep090.mp3",
+   "title": {
+    "de": "Zurück nach Dhaka",
+    "en": "Back to Dhaka"
+   },
+   "artist": {
+    "de": "Folge 90 · B1 · Zwischen zwei Welten",
+    "en": "Episode 90 · B1 · Between Two Worlds"
+   },
+   "cover": "stories/img/ep090.webp",
+   "dur": 298.9
+  },
+  {
+   "type": "story",
+   "id": "ep091",
+   "ep": 91,
+   "level": "B1",
+   "chapter": 6,
+   "file": "stories/audio/ep091.mp3",
+   "title": {
+    "de": "Eine Hochzeit in Dhaka",
+    "en": "A wedding in Dhaka"
+   },
+   "artist": {
+    "de": "Folge 91 · B1 · Zwischen zwei Welten",
+    "en": "Episode 91 · B1 · Between Two Worlds"
+   },
+   "cover": "stories/img/ep091.webp",
+   "dur": 285.0
+  },
+  {
+   "type": "story",
+   "id": "ep092",
+   "ep": 92,
+   "level": "B1",
+   "chapter": 6,
+   "file": "stories/audio/ep092.mp3",
+   "title": {
+    "de": "Jonas und Elif",
+    "en": "Jonas and Elif"
+   },
+   "artist": {
+    "de": "Folge 92 · B1 · Zwischen zwei Welten",
+    "en": "Episode 92 · B1 · Between Two Worlds"
+   },
+   "cover": "stories/img/ep092.webp",
+   "dur": 287.6
+  },
+  {
+   "type": "story",
+   "id": "ep093",
+   "ep": 93,
+   "level": "B1",
+   "chapter": 6,
+   "file": "stories/audio/ep093.mp3",
+   "title": {
+    "de": "Der Anker",
+    "en": "The Anchor"
+   },
+   "artist": {
+    "de": "Folge 93 · B1 · Zwischen zwei Welten",
+    "en": "Episode 93 · B1 · Between Two Worlds"
+   },
+   "cover": "stories/img/ep093.webp",
+   "dur": 304.5
+  },
+  {
+   "type": "story",
+   "id": "ep094",
+   "ep": 94,
+   "level": "B1",
+   "chapter": 6,
+   "file": "stories/audio/ep094.mp3",
+   "title": {
+    "de": "Kisten, Kisten, Kisten",
+    "en": "Boxes, boxes, boxes"
+   },
+   "artist": {
+    "de": "Folge 94 · B1 · Zwischen zwei Welten",
+    "en": "Episode 94 · B1 · Between Two Worlds"
+   },
+   "cover": "stories/img/ep094.webp",
+   "dur": 319.9
+  },
+  {
+   "type": "story",
+   "id": "ep095",
+   "ep": 95,
+   "level": "B1",
+   "chapter": 6,
+   "file": "stories/audio/ep095.mp3",
+   "title": {
+    "de": "Die Eröffnung",
+    "en": "The opening"
+   },
+   "artist": {
+    "de": "Folge 95 · B1 · Zwischen zwei Welten",
+    "en": "Episode 95 · B1 · Between Two Worlds"
+   },
+   "cover": "stories/img/ep095.webp",
+   "dur": 311.7
+  },
+  {
+   "type": "story",
+   "id": "ep096",
+   "ep": 96,
+   "level": "B1",
+   "chapter": 6,
+   "file": "stories/audio/ep096.mp3",
+   "title": {
+    "de": "Die Trompete im Seniorenheim",
+    "en": "The trumpet in the care home"
+   },
+   "artist": {
+    "de": "Folge 96 · B1 · Zwischen zwei Welten",
+    "en": "Episode 96 · B1 · Between Two Worlds"
+   },
+   "cover": "stories/img/ep096.webp",
+   "dur": 304.4
+  },
+  {
+   "type": "story",
+   "id": "ep097",
+   "ep": 97,
+   "level": "B1",
+   "chapter": 6,
+   "file": "stories/audio/ep097.mp3",
+   "title": {
+    "de": "Wo ist Mozart?",
+    "en": "Where is Mozart?"
+   },
+   "artist": {
+    "de": "Folge 97 · B1 · Zwischen zwei Welten",
+    "en": "Episode 97 · B1 · Between Two Worlds"
+   },
+   "cover": "stories/img/ep097.webp",
+   "dur": 312.1
+  },
+  {
+   "type": "story",
+   "id": "ep098",
+   "ep": 98,
+   "level": "B1",
+   "chapter": 6,
+   "file": "stories/audio/ep098.mp3",
+   "title": {
+    "de": "Der Zeuge",
+    "en": "The witness"
+   },
+   "artist": {
+    "de": "Folge 98 · B1 · Zwischen zwei Welten",
+    "en": "Episode 98 · B1 · Between Two Worlds"
+   },
+   "cover": "stories/img/ep098.webp",
+   "dur": 305.7
+  },
+  {
+   "type": "story",
+   "id": "ep099",
+   "ep": 99,
+   "level": "B1",
+   "chapter": 6,
+   "file": "stories/audio/ep099.mp3",
+   "title": {
+    "de": "Die B1-Prüfung",
+    "en": "The B1 exam"
+   },
+   "artist": {
+    "de": "Folge 99 · B1 · Zwischen zwei Welten",
+    "en": "Episode 99 · B1 · Between Two Worlds"
+   },
+   "cover": "stories/img/ep099.webp",
+   "dur": 345.8
+  },
+  {
+   "type": "story",
+   "id": "ep100",
+   "ep": 100,
+   "level": "B2",
+   "chapter": 7,
+   "file": "stories/audio/ep100.mp3",
+   "title": {
+    "de": "Das Interview",
+    "en": "The interview"
+   },
+   "artist": {
+    "de": "Folge 100 · B2 · Große Entscheidungen",
+    "en": "Episode 100 · B2 · Big Decisions"
+   },
+   "cover": "stories/img/ep100.webp",
+   "dur": 333.8
+  },
+  {
+   "type": "story",
+   "id": "ep101",
+   "ep": 101,
+   "level": "B2",
+   "chapter": 7,
+   "file": "stories/audio/ep101.mp3",
+   "title": {
+    "de": "Die Podiumsdiskussion",
+    "en": "The panel discussion"
+   },
+   "artist": {
+    "de": "Folge 101 · B2 · Große Entscheidungen",
+    "en": "Episode 101 · B2 · Big Decisions"
+   },
+   "cover": "stories/img/ep101.webp",
+   "dur": 333.6
+  },
+  {
+   "type": "story",
+   "id": "ep102",
+   "ep": 102,
+   "level": "B2",
+   "chapter": 7,
+   "file": "stories/audio/ep102.mp3",
+   "title": {
+    "de": "Der verschwundene Truck",
+    "en": "The vanished truck"
+   },
+   "artist": {
+    "de": "Folge 102 · B2 · Große Entscheidungen",
+    "en": "Episode 102 · B2 · Big Decisions"
+   },
+   "cover": "stories/img/ep102.webp",
+   "dur": 334.6
+  },
+  {
+   "type": "story",
+   "id": "ep103",
+   "ep": 103,
+   "level": "B2",
+   "chapter": 7,
+   "file": "stories/audio/ep103.mp3",
+   "title": {
+    "de": "Das Angebot",
+    "en": "The offer"
+   },
+   "artist": {
+    "de": "Folge 103 · B2 · Große Entscheidungen",
+    "en": "Episode 103 · B2 · Big Decisions"
+   },
+   "cover": "stories/img/ep103.webp",
+   "dur": 358.2
+  },
+  {
+   "type": "story",
+   "id": "ep104",
+   "ep": 104,
+   "level": "B2",
+   "chapter": 7,
+   "file": "stories/audio/ep104.mp3",
+   "title": {
+    "de": "Ein neuer Mensch",
+    "en": "A new person"
+   },
+   "artist": {
+    "de": "Folge 104 · B2 · Große Entscheidungen",
+    "en": "Episode 104 · B2 · Big Decisions"
+   },
+   "cover": "stories/img/ep104.webp",
+   "dur": 334.5
+  },
+  {
+   "type": "story",
+   "id": "ep105",
+   "ep": 105,
+   "level": "B2",
+   "chapter": 7,
+   "file": "stories/audio/ep105.mp3",
+   "title": {
+    "de": "Zu viel",
+    "en": "Too much"
+   },
+   "artist": {
+    "de": "Folge 105 · B2 · Große Entscheidungen",
+    "en": "Episode 105 · B2 · Big Decisions"
+   },
+   "cover": "stories/img/ep105.webp",
+   "dur": 365.6
+  },
+  {
+   "type": "story",
+   "id": "ep106",
+   "ep": 106,
+   "level": "B2",
+   "chapter": 7,
+   "file": "stories/audio/ep106.mp3",
+   "title": {
+    "de": "Helden und Monster",
+    "en": "Heroes and monsters"
+   },
+   "artist": {
+    "de": "Folge 106 · B2 · Große Entscheidungen",
+    "en": "Episode 106 · B2 · Big Decisions"
+   },
+   "cover": "stories/img/ep106.webp",
+   "dur": 279.1
+  },
+  {
+   "type": "story",
+   "id": "ep107",
+   "ep": 107,
+   "level": "B2",
+   "chapter": 7,
+   "file": "stories/audio/ep107.mp3",
+   "title": {
+    "de": "Ingrid und Walter",
+    "en": "Ingrid and Walter"
+   },
+   "artist": {
+    "de": "Folge 107 · B2 · Große Entscheidungen",
+    "en": "Episode 107 · B2 · Big Decisions"
+   },
+   "cover": "stories/img/ep107.webp",
+   "dur": 324.6
+  },
+  {
+   "type": "story",
+   "id": "ep108",
+   "ep": 108,
+   "level": "B2",
+   "chapter": 7,
+   "file": "stories/audio/ep108.mp3",
+   "title": {
+    "de": "Der richtige Moment",
+    "en": "The right moment"
+   },
+   "artist": {
+    "de": "Folge 108 · B2 · Große Entscheidungen",
+    "en": "Episode 108 · B2 · Big Decisions"
+   },
+   "cover": "stories/img/ep108.webp",
+   "dur": 383.4
+  },
+  {
+   "type": "story",
+   "id": "ep109",
+   "ep": 109,
+   "level": "B2",
+   "chapter": 7,
+   "file": "stories/audio/ep109.mp3",
+   "title": {
+    "de": "Zwei Welten",
+    "en": "Two worlds"
+   },
+   "artist": {
+    "de": "Folge 109 · B2 · Große Entscheidungen",
+    "en": "Episode 109 · B2 · Big Decisions"
+   },
+   "cover": "stories/img/ep109.webp",
+   "dur": 359.3
+  }
+ ],
+ "storyChapters": [
+  {
+   "de": "Neu in Hamburg",
+   "en": "New in Hamburg",
+   "img": "stories/img/ch1.webp"
+  },
+  {
+   "de": "Arbeit in Hamburg",
+   "en": "Working in Hamburg",
+   "img": "stories/img/ch2.webp"
+  },
+  {
+   "de": "Nila in Hamburg",
+   "en": "Nila in Hamburg",
+   "img": "stories/img/ch3.webp"
+  },
+  {
+   "de": "Winter in Hamburg",
+   "en": "Winter in Hamburg",
+   "img": "stories/img/ch4.webp"
+  },
+  {
+   "de": "Curry im Regen",
+   "en": "Curry in the Rain",
+   "img": "stories/img/ch5.webp"
+  },
+  {
+   "de": "Zwischen zwei Welten",
+   "en": "Between Two Worlds",
+   "img": "stories/img/ch6.webp"
+  },
+  {
+   "de": "Große Entscheidungen",
+   "en": "Big Decisions",
+   "img": "stories/img/ch7.webp"
+  }
  ]
 }

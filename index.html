@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Germalingo Radio</title>
-<meta name="description" content="Germalingo Radio: Bansuri, Dotara und Tabla rund um die Uhr. Ein bengalisches Dorf, das mit dem echten Tageslicht vom Morgen bis in die Nacht wandert.">
+<meta name="description" content="Germalingo Radio: Bansuri, Dotara und Tabla rund um die Uhr und 109 deutsche Geschichten zum Mitlesen, von A1 bis B2. Ein bengalisches Dorf, das mit dem echten Tageslicht vom Morgen bis in die Nacht wandert.">
 <meta name="theme-color" content="#0d0b14">
 <link rel="icon" href="icon-192.png">
 <link rel="apple-touch-icon" href="icon-192.png">
 <link rel="manifest" href="manifest.webmanifest">
 <meta property="og:title" content="Germalingo Radio">
-<meta property="og:description" content="Bansuri, Dotara und Tabla rund um die Uhr, in einem Dorf, das mit dem echten Tageslicht lebt.">
+<meta property="og:description" content="Bansuri, Dotara und Tabla rund um die Uhr und 109 deutsche Geschichten zum Mitlesen, in einem Dorf, das mit dem echten Tageslicht lebt.">
 <meta property="og:image" content="https://radio.germalingo.com/og.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="playlist.json" as="fetch" crossorigin>
@@ -46,12 +46,25 @@
 </div>
 
 <main class="hero" id="hero">
+  <div class="hrow">
+    <div class="chan glass" role="tablist" aria-label="Kanal / Channel"><button role="tab" data-c="music" id="cMusic">Radio</button><button role="tab" data-c="stories" id="cStories">Geschichten</button></div>
+    <button class="hb glass" id="tTxt" aria-pressed="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 6h14M5 10.5h14M5 15h9" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M17 14.5v5M14.5 17h5" stroke="currentColor" stroke-width="2" stroke-linecap="round" opacity=".55"/></svg><span id="tTxtL">Text</span></button>
+    <button class="hb glass" id="tSet" aria-haspopup="dialog" aria-expanded="false" aria-label="Einstellungen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 18L8 6h1.6l4.5 12M5.2 13.8h7.2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M15.5 12.2a3 3 0 1 1 0 5.6M20.5 10.5V18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+    <div class="pop glass" id="pop" role="dialog" hidden></div>
+  </div>
   <div class="onair"><span class="dot"></span><span id="air"></span><span class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i></span></div>
   <h1 id="t1">Germalingo Radio</h1>
   <h2 id="t2"></h2>
   <p class="meta" id="meta"></p>
   <p class="msg" id="msg" role="status"></p>
 </main>
+
+<section class="read glass" id="read" aria-label="Text">
+  <div class="rh" id="rh"><span class="rk" id="rk"></span></div>
+  <div class="rb" id="rb" lang="de"></div>
+  <div class="rtr hint" id="rtr"></div>
+</section>
+<div class="wpop glass" id="wpop" role="tooltip" hidden></div>
 
 <section class="dock glass" aria-label="Player">
   <div class="prog" id="prog" role="slider" aria-label="Position" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" tabindex="0"><b id="bar"></b></div>
@@ -60,6 +73,7 @@
     <span class="nt"><b id="n1">Germalingo Radio</b><small id="n2"></small></span>
   </div>
   <div class="ctl">
+    <button class="ib pvb" id="pv" aria-label="Zurück"><svg viewBox="0 0 24 24"><path d="M18 5.5l-9 6.5 9 6.5z" fill="currentColor"/><rect x="5.3" y="5.5" width="2.5" height="13" rx="1" fill="currentColor"/></svg></button>
     <button class="pp" id="pp" aria-label="Play"></button>
     <button class="ib" id="nx" aria-label="Next"><svg viewBox="0 0 24 24"><path d="M6 5.5l9 6.5-9 6.5z" fill="currentColor"/><rect x="16.2" y="5.5" width="2.5" height="13" rx="1" fill="currentColor"/></svg></button>
   </div>
@@ -73,9 +87,9 @@
 <aside class="sheet glass" id="sheet" aria-label="Tracks" hidden>
   <div class="sh"><b id="hList"></b><button class="ib x" id="shx" aria-label="close"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></button></div>
   <div class="list" id="list"></div>
-  <a class="car" href="https://drive.germalingo.com" target="_blank" rel="noopener">
+  <a class="car" href="https://move.germalingo.com" target="_blank" rel="noopener">
     <svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="16" fill="#1565c0"/><path d="M14 38l5-11a5 5 0 0 1 4.6-3h16.8a5 5 0 0 1 4.6 3l5 11v9a2 2 0 0 1-2 2h-3a2 2 0 0 1-2-2v-2H21v2a2 2 0 0 1-2 2h-3a2 2 0 0 1-2-2z" fill="#fff"/><circle cx="21" cy="39" r="3" fill="#1565c0"/><circle cx="43" cy="39" r="3" fill="#1565c0"/><path d="M20 33l3.5-7h17l3.5 7z" fill="#9ec5f8"/></svg>
-    <span><b>GermaDrive</b><small id="carTxt"></small></span>
+    <span><b>GermaMove</b><small id="carTxt"></small></span>
   </a>
 </aside>
 

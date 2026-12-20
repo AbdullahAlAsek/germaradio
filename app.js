@@ -13,21 +13,27 @@ var LS = { get: function (k, d) { try { var v = localStorage.getItem('gr_' + k);
 
 // ---------- texts ----------
 var TX = {
-  de: { air: 'On Air', paused: 'Pausiert', ready: 'Bereit', talk: 'Durchsage', tagline: 'Bansuri, Dotara und Tabla. Rund um die Uhr.', tune: 'Tippe auf Play und lass das Dorf klingen.',
-    list: 'Titel', car: 'Germalingo Radio auch im Autoradio', err: 'Dieser Titel lässt sich gerade nicht laden.', errPl: 'Die Titelliste lässt sich nicht laden.',
+  de: { air: 'On Air', airS: 'Jetzt läuft', paused: 'Pausiert', ready: 'Bereit', talk: 'Durchsage', tagline: 'Bansuri, Dotara und Tabla. Rund um die Uhr.', taglineS: 'Deutsche Geschichten zum Mitlesen. 109 Folgen, A1 bis B2.', tune: 'Tippe auf Play und lass das Dorf klingen.',
+    tuneS: 'Tippe auf Play, die Geschichte beginnt.', resume: 'weiter ab {t}', chMusic: 'Radio', stories: 'Geschichten', all: 'Alle', chapter: 'Kapitel', heard: 'gehört', text: 'Text', settings: 'Einstellungen', prev: 'Zurück',
+    hint: 'Tippe auf einen Satz, um ihn zu hören. Unterstrichene Wörter zeigen ihre Bedeutung.', speed: 'Tempo', trans: 'Übersetzung', transS: 'Englisch, unter dem Text', music: 'Hintergrundmusik', musicV: 'Lautstärke der Musik',
+    list: 'Titel', car: 'Radio und Geschichten auch im Spiel', err: 'Dieser Titel lässt sich gerade nicht laden.', errS: 'Diese Geschichte lässt sich gerade nicht laden.', errT: 'Der Text lässt sich gerade nicht laden.', noText: 'Zu dieser Folge gibt es keinen Text.', errPl: 'Die Titelliste lässt sich nicht laden.',
     about: 'Über das Radio', contact: 'Kontakt', live: 'Jetzt', preview: 'Vorschau', dialNote: 'Ziehe über den Tag, um ihn vorzuspulen.', place: 'Tageslicht wie in {z}', rise: 'Aufgang', set: 'Untergang',
-    aboutP: ['Germalingo Radio spielt Musik von Germalingo, rund um die Uhr und in zufälliger Reihenfolge. Jeden Titel kannst du auch direkt in der Liste wählen.',
+    aboutP: ['Germalingo Radio hat zwei Kanäle. Im Radio läuft Musik von Germalingo, rund um die Uhr und in zufälliger Reihenfolge. Jeden Titel kannst du auch direkt in der Liste wählen.',
       'Die ersten Stücke sind Instrumentalmusik für Bansuri-Flöte, Dotara, Ektara, Tabla, Khol und Dhol. Sie wurden eigens für diesen Sender komponiert und am Computer erzeugt, nach Ragas und Volksweisen aus Bengalen.',
+      'Im Kanal Geschichten hörst du die 109 Folgen von GermaVocab: Rafis Weg von der Ankunft in Hamburg bis zu den großen Entscheidungen, von A1 bis B2. Die Folgen laufen der Reihe nach, und das Radio merkt sich, wo du aufgehört hast. Der Text läuft mit, ein Tipp auf einen Satz spielt ihn ab, und unterstrichene Wörter zeigen ihre Bedeutung auf Englisch und Bangla.',
       'Das Dorf im Hintergrund lebt mit dem echten Tageslicht. Morgendämmerung, Mittag, Abendrot und Nacht kommen zur gleichen Zeit wie bei dir draußen; Sonnenaufgang und Sonnenuntergang werden aus deiner Zeitzone berechnet. Auch die Vögel wechseln mit der Tageszeit: Reiher und Singvögel am Morgen, kreisende Milane am Mittag, heimkehrende Schwärme am Abend, Fledermäuse, Eulen und Glühwürmchen in der Nacht.',
-      'Zwischendurch gibt es kurze Durchsagen. Das Radio läuft auch im Spiel GermaDrive.'],
+      'Zwischendurch gibt es kurze Durchsagen. Radio und Geschichten laufen auch im Spiel GermaMove.'],
     contactP: 'Fragen, Wünsche oder Ideen für den Sender? Wir freuen uns über jede Nachricht.' },
-  en: { air: 'On Air', paused: 'Paused', ready: 'Ready', talk: 'Announcement', tagline: 'Bansuri, dotara and tabla. Around the clock.', tune: 'Tap play and let the village sing.',
-    list: 'Tracks', car: 'Germalingo Radio on the car radio too', err: 'This track cannot be loaded right now.', errPl: 'The track list cannot be loaded.',
+  en: { air: 'On Air', airS: 'Now playing', paused: 'Paused', ready: 'Ready', talk: 'Announcement', tagline: 'Bansuri, dotara and tabla. Around the clock.', taglineS: 'German stories to read along. 109 episodes, A1 to B2.', tune: 'Tap play and let the village sing.',
+    tuneS: 'Tap play to start the story.', resume: 'continues at {t}', chMusic: 'Radio', stories: 'Stories', all: 'All', chapter: 'Chapter', heard: 'heard', text: 'Text', settings: 'Settings', prev: 'Previous',
+    hint: 'Tap a sentence to hear it. Underlined words show their meaning.', speed: 'Speed', trans: 'Translation', transS: 'English, below the text', music: 'Background music', musicV: 'Music volume',
+    list: 'Tracks', car: 'Radio and stories in the game too', err: 'This track cannot be loaded right now.', errS: 'This story cannot be loaded right now.', errT: 'The text cannot be loaded right now.', noText: 'There is no text for this episode.', errPl: 'The track list cannot be loaded.',
     about: 'About the radio', contact: 'Contact', live: 'Now', preview: 'Preview', dialNote: 'Drag across the day to fast-forward it.', place: 'Daylight as in {z}', rise: 'Sunrise', set: 'Sunset',
-    aboutP: ['Germalingo Radio plays music by Germalingo, around the clock and in random order. You can also pick any track straight from the list.',
+    aboutP: ['Germalingo Radio has two channels. Radio plays music by Germalingo, around the clock and in random order. You can also pick any track straight from the list.',
       'The first pieces are instrumentals for bansuri flute, dotara, ektara, tabla, khol and dhol. They were composed for this station and made on the computer, based on ragas and folk tunes from Bengal.',
+      "The Stories channel has the 109 episodes of GermaVocab: Rafi's path from his arrival in Hamburg to the big decisions, from A1 to B2. Episodes play in order, and the radio remembers where you stopped. The text follows along, a tap on a sentence plays it, and underlined words show their meaning in English and Bangla.",
       'The village in the background lives with the real daylight. Dawn, midday, sunset and night arrive at the same time as outside your window; sunrise and sunset are worked out from your time zone. The birds change with the hour too: egrets and songbirds in the morning, circling kites at midday, flocks flying home in the evening, bats, owls and fireflies at night.',
-      'Short announcements play in between. The radio also plays in the game GermaDrive.'],
+      'Short announcements play in between. Radio and stories also play in the game GermaMove.'],
     contactP: 'Questions, wishes or ideas for the station? We are happy to hear from you.' }
 };
 var PH = {
@@ -529,10 +535,16 @@ document.addEventListener('pointerdown', function (e) {
   if (!$('sheet').hidden && !$('sheet').contains(e.target) && !$('lst').contains(e.target)) closeSheet();
 });
 
-// ---------- the radio ----------
-var PL = null, SONGS = [], TALKS = [], bag = [], hist = [], CUR = null, sinceTalk = 0, talkI = 0, errs = 0, started = false;
+// ---------- the radio and the stories ----------
+var PL = null, SONGS = [], TALKS = [], STORIES = [], CHAPS = [], bag = [], hist = [], CUR = null, sinceTalk = 0, talkI = 0, errs = 0, started = false;
+var MODE = /^#(geschichten|stories)$/i.test(location.hash) ? 'stories' : (LS.get('mode', 'music') === 'stories' ? 'stories' : 'music');
 var A = new Audio(); A.preload = 'auto'; window.GRAudio = A;
 var vol = LS.get('vol', 0.85); A.volume = vol; $('vol').value = Math.round(vol * 100);
+var SP = LS.get('stp', {}), SD = LS.get('std', {}), pendingSeek = 0, lastSave = 0;
+var SET = { rate: LS.get('rate', 1), tr: LS.get('tr', true), mus: LS.get('mus', true), mv: LS.get('mv', 0.35), lv: LS.get('lvf', 'all'), txt: LS.get('txt', true) };
+function isStory(it) { return !!it && it.type === 'story'; }
+function storyBy(n) { for (var i = 0; i < STORIES.length; i++) if (STORIES[i].ep === n) return STORIES[i]; return null; }
+function curStory() { return storyBy(LS.get('stc', 1)) || STORIES[0] || null; }
 function shuffle(a) { for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)), x = a[i]; a[i] = a[j]; a[j] = x; } return a; }
 function refill() {
   bag = shuffle(SONGS.slice());
@@ -548,97 +560,300 @@ function coverOf(it) {
   return 'covers/v' + (hash(it.id || it.file || '') % 6 + 1) + '.jpg';
 }
 function setMsg(s) { $('msg').textContent = s || ''; }
-function playItem(it) {
+function begin() { if (!started) { started = true; document.body.classList.remove('idle'); } }
+function play() {
+  var p = A.play();
+  if (p && p.catch) p.catch(function (e) { if (e && e.name === 'NotAllowedError') { started = false; document.body.classList.add('idle'); setMsg(t('tune')); render(); } });
+}
+function resumeAt(it) { var s = SP[it.ep] || 0; return s > 3 && s < (it.dur || 1e9) - 6 ? s : 0; }
+function savePos(force) {
+  if (!isStory(CUR) || !A.getAttribute('src')) return;
+  var now = Date.now(); if (!force && now - lastSave < 4000) return; lastSave = now;
+  var s = A.currentTime || 0; if (s > 3) { SP[CUR.ep] = Math.round(s); LS.set('stp', SP); }
+}
+function playItem(it, at) {
   if (!it) return;
-  CUR = it; if (it.type !== 'talk') { hist.push(it); if (hist.length > 20) hist.shift(); sinceTalk++; }
-  A.src = it.file;
-  var p = A.play(); if (p && p.catch) p.catch(function (e) { if (e && e.name === 'NotAllowedError') { started = false; document.body.classList.add('idle'); setMsg(t('tune')); render(); } });
+  if (isStory(CUR) && CUR !== it) savePos(true);
+  CUR = it;
+  if (isStory(it)) { LS.set('stc', it.ep); pendingSeek = at !== undefined ? at : resumeAt(it); musNew(); }
+  else if (it.type !== 'talk') { hist.push(it); if (hist.length > 20) hist.shift(); sinceTalk++; }
+  A.defaultPlaybackRate = isStory(it) ? SET.rate : 1;
+  A.src = it.file; A.playbackRate = A.defaultPlaybackRate;
+  play();
   setMsg(''); document.body.classList.toggle('rain', it.scene === 'rain'); rates();
   var h = $('hero'); h.classList.remove('swap'); void h.offsetWidth; h.classList.add('swap');
-  render(); media();
-  var nx = peek(); if (nx) { var pre = new Image(); pre.src = coverOf(nx); }
+  render(); media(); if (isStory(it)) textFor(it);
+  var nx = isStory(it) ? after(it, 1) : peek(); if (nx) { var pre = new Image(); pre.src = coverOf(nx); }
 }
-function next() { playItem(take()); }
+function after(it, d) { var i = STORIES.indexOf(it); return STORIES.length ? STORIES[((i < 0 ? 0 : i + d) % STORIES.length + STORIES.length) % STORIES.length] : null; }
+function next() { if (MODE === 'stories') { if (CUR) { SP[CUR.ep] = 0; LS.set('stp', SP); } playItem(after(CUR, 1), 0); } else playItem(take()); }
+function prev() {
+  if (MODE !== 'stories') return;
+  if (A.getAttribute('src') && A.currentTime > 6) { A.currentTime = 0; if (A.paused) play(); return; }
+  playItem(after(CUR, -1), 0);
+}
 function toggle() {
   if (!PL) return;
-  if (!started) { started = true; document.body.classList.remove('idle'); if (CUR && A.src) A.play(); else { var first = (PL.items || []).filter(function (x) { return x.first; })[0]; if (first) playItem(first); else next(); } render(); return; }
-  if (A.paused) A.play(); else A.pause();
+  begin();
+  if (!CUR || !A.getAttribute('src')) {
+    if (MODE === 'stories') playItem(CUR || curStory());
+    else { var first = !hist.length && (PL.items || []).filter(function (x) { return x.first; })[0]; if (first) playItem(first); else next(); }
+    render(); return;
+  }
+  if (A.paused) play(); else A.pause();
 }
-A.addEventListener('ended', function () { errs = 0; next(); });
-A.addEventListener('play', render); A.addEventListener('pause', render);
+function setMode(m) {
+  if (m === MODE || !PL) return;
+  var was = started && !A.paused;
+  savePos(true); A.pause(); A.removeAttribute('src'); try { A.load(); } catch (e) {}
+  MODE = m; LS.set('mode', m); setMsg('');
+  document.body.classList.toggle('st', m === 'stories'); document.body.classList.remove('rain'); rates();
+  CUR = m === 'stories' ? curStory() : null;
+  if (m === 'stories') { ensureText(); textFor(CUR); }
+  if (was) { if (m === 'stories') playItem(CUR); else next(); }
+  list(); render(); media(); popOpen(false); heroSize();
+}
+A.addEventListener('loadedmetadata', function () { if (pendingSeek && isStory(CUR) && pendingSeek < A.duration) A.currentTime = pendingSeek; pendingSeek = 0; A.playbackRate = isStory(CUR) ? SET.rate : 1; });
+A.addEventListener('ended', function () {
+  errs = 0;
+  if (isStory(CUR)) { SD[CUR.ep] = 1; SP[CUR.ep] = 0; LS.set('std', SD); LS.set('stp', SP); }
+  next();
+});
+A.addEventListener('play', render);
+A.addEventListener('pause', function () { savePos(true); render(); });
 A.addEventListener('playing', function () { errs = 0; setMsg(''); render(); });
 A.addEventListener('error', function () {
   if (!A.getAttribute('src') || !started) return;
-  errs++; setMsg(t('err'));
+  errs++;
+  if (isStory(CUR)) { setMsg(t('errS')); render(); return; }
+  setMsg(t('err'));
   if (errs < Math.max(3, SONGS.length)) setTimeout(next, 1200); else render();
 });
-A.addEventListener('timeupdate', prog); A.addEventListener('durationchange', prog);
+A.addEventListener('timeupdate', function () { prog(); savePos(); });
+A.addEventListener('durationchange', prog);
+window.addEventListener('pagehide', function () { savePos(true); });
 function prog() {
-  var d = isFinite(A.duration) ? A.duration : (CUR && CUR.dur) || 0;
-  $('bar').style.width = d ? (A.currentTime / d * 100) + '%' : '0';
-  $('tc').textContent = fmt(A.currentTime); $('td').textContent = fmt(d);
-  $('prog').setAttribute('aria-valuenow', d ? Math.round(A.currentTime / d * 100) : 0);
+  var d = isFinite(A.duration) && A.getAttribute('src') ? A.duration : (CUR && CUR.dur) || 0;
+  var c = A.getAttribute('src') ? A.currentTime : (isStory(CUR) ? resumeAt(CUR) : 0);
+  $('bar').style.width = d ? (c / d * 100) + '%' : '0';
+  $('tc').textContent = fmt(c); $('td').textContent = fmt(d);
+  $('prog').setAttribute('aria-valuenow', d ? Math.round(c / d * 100) : 0);
 }
 function seek(e) {
-  if (!isFinite(A.duration) || !CUR || CUR.type === 'talk') return;
+  if (!isFinite(A.duration) || !CUR || CUR.type === 'talk' || !A.getAttribute('src')) return;
   var r = $('prog').getBoundingClientRect(); A.currentTime = clamp((e.clientX - r.left) / r.width, 0, 0.999) * A.duration;
 }
 $('prog').addEventListener('pointerdown', seek);
 $('prog').addEventListener('keydown', function (e) { if (!isFinite(A.duration)) return; if (e.key === 'ArrowRight') A.currentTime = Math.min(A.duration - 1, A.currentTime + 10); if (e.key === 'ArrowLeft') A.currentTime = Math.max(0, A.currentTime - 10); });
 $('pp').addEventListener('click', toggle);
-$('nx').addEventListener('click', function () { if (!PL) return; if (!started) { started = true; document.body.classList.remove('idle'); } next(); });
+$('nx').addEventListener('click', function () { if (!PL) return; begin(); next(); });
+$('pv').addEventListener('click', function () { if (!PL) return; begin(); prev(); });
 $('vol').addEventListener('input', function () { vol = this.value / 100; A.volume = vol; LS.set('vol', vol); });
 document.addEventListener('keydown', function (e) {
   if (e.code === 'Space' && !/^(INPUT|BUTTON|A)$/.test(e.target.tagName)) { e.preventDefault(); toggle(); }
-  if (e.key === 'Escape') { dialOpen(false); closeSheet(); var m = document.querySelector('.mbg'); if (m) m.remove(); }
+  if (e.key === 'Escape') { dialOpen(false); closeSheet(); popOpen(false); wordPop(null); var m = document.querySelector('.mbg'); if (m) m.remove(); }
 });
 function titles(it) {
-  if (!it) return ['Germalingo Radio', t('tagline'), ''];
+  if (!it) return ['Germalingo Radio', t(MODE === 'stories' ? 'taglineS' : 'tagline'), ''];
   if (it.type === 'talk') return ['Germalingo Radio', t('talk'), ''];
   var T = it.title || {};
+  if (isStory(it)) return [T.de || la(T), la(it.artist), lang === 'en' ? (T.en || '') : ''];
   if (typeof T === 'string') return [T, it.artist || '', [la(it.style), la(it.instruments)].filter(Boolean).join(' · ')];
   return [T.bn || la(T), T.bn ? la(T) : (it.artist || ''), [la(it.style), la(it.instruments)].filter(Boolean).join(' · ')];
 }
+var ICP = '<svg viewBox="0 0 24 24"><path d="M8 5.2v13.6l11-6.8z" fill="currentColor"/></svg>', ICZ = '<svg viewBox="0 0 24 24"><rect x="6.5" y="5" width="4" height="14" rx="1.3" fill="currentColor"/><rect x="13.5" y="5" width="4" height="14" rx="1.3" fill="currentColor"/></svg>';
 function render() {
-  var playing = started && !A.paused;
+  var playing = started && !A.paused && !!A.getAttribute('src'), st = MODE === 'stories';
   document.body.classList.toggle('playing', playing);
-  $('pp').innerHTML = playing ? '<svg viewBox="0 0 24 24"><rect x="6.5" y="5" width="4" height="14" rx="1.3" fill="currentColor"/><rect x="13.5" y="5" width="4" height="14" rx="1.3" fill="currentColor"/></svg>' : '<svg viewBox="0 0 24 24"><path d="M8 5.2v13.6l11-6.8z" fill="currentColor"/></svg>';
+  $('pp').innerHTML = playing ? ICZ : ICP;
   $('pp').setAttribute('aria-label', playing ? 'Pause' : 'Play');
-  $('air').textContent = !started ? t('ready') : playing ? (CUR && CUR.type === 'talk' ? t('talk') : t('air')) : t('paused');
+  $('air').textContent = !started ? t('ready') : playing ? (CUR && CUR.type === 'talk' ? t('talk') : st ? t('airS') : t('air')) : t('paused');
   var tt = titles(CUR);
   $('t1').textContent = tt[0]; $('t2').textContent = tt[1];
-  $('meta').textContent = CUR ? tt[2] : (started ? '' : t('tune'));
-  $('n1').textContent = tt[0]; $('n2').textContent = CUR ? tt[1] : t('tagline');
+  var meta = tt[2];
+  if (st && CUR && !A.getAttribute('src')) { var r = resumeAt(CUR); meta = (meta ? meta + ' · ' : '') + (r ? t('resume').replace('{t}', fmt(r)) : t('tuneS')); }
+  else if (!CUR && !started) meta = t('tune');
+  $('meta').textContent = meta;
+  $('n1').textContent = tt[0]; $('n2').textContent = CUR ? tt[1] : t(st ? 'taglineS' : 'tagline');
   var cv = coverOf(CUR || null);
   if ($('cov')._s !== cv) { $('cov')._s = cv; $('cov').innerHTML = '<img alt="" src="' + esc(cv) + '">'; }
   document.querySelectorAll('.song').forEach(function (b) { b.classList.toggle('cur', !!CUR && b._it === CUR); });
+  document.querySelectorAll('.chan button').forEach(function (b) { var on = b.getAttribute('data-c') === MODE; b.classList.toggle('on', on); b.setAttribute('aria-selected', on ? 'true' : 'false'); });
   document.title = playing && CUR ? tt[0] + ' · Germalingo Radio' : 'Germalingo Radio';
-  prog();
+  if (st && CUR && $('rh')._n !== CUR.ep) {
+    $('rh')._n = CUR.ep; $('rh').style.backgroundImage = 'url("' + coverOf(CUR) + '")';
+  }
+  if (st && CUR) $('rk').innerHTML = '<small><span class="lv">' + esc(CUR.level) + '</span>' + esc((lang === 'de' ? 'Folge ' : 'Episode ') + CUR.ep) + '</small><b>' + esc(chapName(CUR)) + '</b>';
+  prog(); heroSize();
 }
+function chapName(it) { var c = CHAPS[(it.chapter || 1) - 1]; return c ? la(c) : ''; }
 function media() {
-  if (!('mediaSession' in navigator) || !CUR) return;
-  var tt = titles(CUR), abs = new URL(coverOf(CUR), location.href).href;
+  if (!('mediaSession' in navigator)) return;
+  var ms = navigator.mediaSession;
+  function on(a, f) { try { ms.setActionHandler(a, f); } catch (e) {} }
+  if (!CUR) { try { ms.metadata = null; } catch (e) {} return; }
+  var st = isStory(CUR), tt = titles(CUR), abs = new URL(coverOf(CUR), location.href).href;
   try {
-    navigator.mediaSession.metadata = new MediaMetadata({ title: tt[0] + (tt[1] && CUR.title && CUR.title.bn ? ' · ' + tt[1] : ''), artist: CUR.artist || 'Germalingo', album: 'Germalingo Radio', artwork: [{ src: abs, sizes: '600x600', type: 'image/jpeg' }] });
-    navigator.mediaSession.setActionHandler('play', function () { toggle(); });
-    navigator.mediaSession.setActionHandler('pause', function () { A.pause(); });
-    navigator.mediaSession.setActionHandler('nexttrack', function () { next(); });
+    ms.metadata = new MediaMetadata({ title: tt[0] + (!st && tt[1] && CUR.title && CUR.title.bn ? ' · ' + tt[1] : ''), artist: st ? tt[1] : (CUR.artist || 'Germalingo'), album: st ? 'Germalingo Radio · ' + t('stories') : 'Germalingo Radio', artwork: [{ src: abs, sizes: st ? '720x402' : '600x600', type: st ? 'image/webp' : 'image/jpeg' }] });
   } catch (e) {}
+  on('play', function () { toggle(); }); on('pause', function () { A.pause(); }); on('nexttrack', function () { begin(); next(); });
+  on('previoustrack', st ? function () { begin(); prev(); } : null);
+  on('seekbackward', st ? function () { A.currentTime = Math.max(0, A.currentTime - 10); } : null);
+  on('seekforward', st ? function () { A.currentTime = Math.min((A.duration || 0) - 1, A.currentTime + 10); } : null);
+  on('seekto', st ? function (d) { if (d && isFinite(d.seekTime)) A.currentTime = d.seekTime; } : null);
 }
 function list() {
   var g = $('list'); g.innerHTML = '';
+  $('hList').textContent = t(MODE === 'stories' ? 'stories' : 'list');
+  if (MODE === 'stories') return listStories(g);
   SONGS.forEach(function (it) {
     var tt = titles(it), b = document.createElement('button'); b.className = 'song'; b._it = it;
     b.innerHTML = '<img alt="" loading="lazy" src="' + esc(coverOf(it)) + '"><span><b>' + esc(tt[0]) + '</b><small>' + esc(tt[1]) + '</small><em>' + esc(la(it.style) || '') + (it.dur ? ' · ' + fmt(it.dur) : '') + '</em></span><span class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i></span>';
-    b.onclick = function () { started = true; document.body.classList.remove('idle'); bag = bag.filter(function (x) { return x !== it; }); playItem(it); };
+    b.onclick = function () { begin(); bag = bag.filter(function (x) { return x !== it; }); playItem(it); };
     g.appendChild(b);
   });
   render();
 }
-function openSheet() { dialOpen(false); $('sheet').hidden = false; $('lst').setAttribute('aria-expanded', 'true'); }
+function listStories(g) {
+  var f = document.createElement('div'); f.className = 'flt'; f.setAttribute('role', 'group');
+  ['all', 'A1', 'A2', 'B1', 'B2'].forEach(function (k) {
+    var b = document.createElement('button'); b.textContent = k === 'all' ? t('all') : k; b.className = SET.lv === k ? 'on' : '';
+    b.onclick = function () { SET.lv = k; LS.set('lvf', k); list(); }; f.appendChild(b);
+  });
+  g.appendChild(f);
+  var cur = null;
+  CHAPS.forEach(function (c, ci) {
+    var its = STORIES.filter(function (x) { return x.chapter === ci + 1 && (SET.lv === 'all' || x.level === SET.lv); });
+    if (!its.length) return;
+    var lv = []; its.forEach(function (x) { if (lv.indexOf(x.level) < 0) lv.push(x.level); });
+    var h = document.createElement('div'); h.className = 'chd'; h.style.backgroundImage = 'url("' + c.img + '")';
+    h.innerHTML = '<span><small>' + esc(t('chapter') + ' ' + (ci + 1) + ' · ' + lv.join(', ')) + '</small><b>' + esc(la(c)) + '</b></span>';
+    g.appendChild(h);
+    its.forEach(function (it) {
+      var b = document.createElement('button'); b.className = 'song sto'; b._it = it;
+      var p = resumeAt(it), done = SD[it.ep];
+      b.innerHTML = '<img alt="" loading="lazy" src="' + esc(coverOf(it)) + '"><span><b>' + it.ep + ' · ' + esc(it.title.de) + '</b><small>' + esc(it.title.en) + '</small><em>' + esc(it.level + ' · ' + fmt(it.dur)) + (done ? ' · <span class="ok">✓ ' + esc(t('heard')) + '</span>' : '') + '</em>' + (p ? '<span class="pr"><i style="width:' + Math.round(p / it.dur * 100) + '%"></i></span>' : '') + '</span><span class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i></span>';
+      b.onclick = function () { begin(); playItem(it); if (window.innerWidth <= 760) closeSheet(); };
+      g.appendChild(b); if (it === CUR) cur = b;
+    });
+  });
+  render();
+  if (cur && !$('sheet').hidden) cur.scrollIntoView({ block: 'center' });
+}
+function openSheet() { dialOpen(false); popOpen(false); $('sheet').hidden = false; $('lst').setAttribute('aria-expanded', 'true'); if (MODE === 'stories') list(); }
 function closeSheet() { $('sheet').hidden = true; $('lst').setAttribute('aria-expanded', 'false'); }
 $('lst').addEventListener('click', function (e) { e.stopPropagation(); if ($('sheet').hidden) openSheet(); else closeSheet(); });
 $('shx').addEventListener('click', closeSheet);
+document.querySelectorAll('.chan button').forEach(function (b) { b.onclick = function () { setMode(b.getAttribute('data-c')); }; });
+
+// ---------- read along ----------
+var TXT = null, TXP = null, RD = { n: 0, ts: [], els: [], idx: -1, hold: 0 };
+function ensureText() {
+  if (TXT || TXP) return;
+  TXP = fetch('stories/text.json').then(function (r) { if (!r.ok) throw Error(); return r.json(); }).then(function (j) {
+    TXT = {}; j.stories.forEach(function (s) { TXT[s.n] = s; }); if (j.music) MUS = j.music; textFor(CUR);
+  }).catch(function () { TXP = null; $('rb').innerHTML = '<p class="rmsg">' + esc(t('errT')) + '</p>'; });
+}
+function textFor(it) {
+  if (!isStory(it)) return;
+  var b = $('rb');
+  if (!TXT) { if (!TXP) ensureText(); b.innerHTML = '<p class="rmsg">…</p>'; return; }
+  if (RD.n === it.ep && b.querySelector('.s')) return;
+  var S = TXT[it.ep];
+  if (!S) { b.innerHTML = '<p class="rmsg">' + esc(t('noText')) + '</p>'; RD.n = it.ep; RD.ts = []; RD.els = []; RD.idx = -1; $('rtr').textContent = ''; return; }
+  var h = [], k = 0; RD.ts = [];
+  S.p.forEach(function (para) {
+    h.push('<p class="pa">');
+    para.forEach(function (s) {
+      RD.ts.push(s[0]);
+      h.push('<span class="s' + (s[3] ? ' dl' : '') + '" data-i="' + k++ + '">');
+      s[1].forEach(function (tk) { h.push(typeof tk === 'string' ? esc(tk) : '<i class="w" data-w="' + (tk[1] - 1) + '">' + esc(tk[0]) + '</i>'); });
+      h.push('</span> ');
+    });
+    h.push('</p>');
+  });
+  b.innerHTML = h.join(''); b.scrollTop = 0;
+  RD.n = it.ep; RD.els = b.querySelectorAll('.s'); RD.idx = -2; RD.hold = 0; wordPop(null); syncText(true);
+}
+function syncText(force) {
+  if (MODE !== 'stories' || !isStory(CUR) || RD.n !== CUR.ep || !RD.ts.length) return;
+  var c = A.getAttribute('src') ? A.currentTime : -1, i = -1, lo = 0, hi = RD.ts.length - 1;
+  if (c >= 0) while (lo <= hi) { var m = (lo + hi) >> 1; if (RD.ts[m] <= c + 0.08) { i = m; lo = m + 1; } else hi = m - 1; }
+  if (i === RD.idx && !force) return;
+  if (RD.els[RD.idx]) RD.els[RD.idx].classList.remove('on');
+  RD.idx = i;
+  var S = TXT && TXT[CUR.ep], s = null;
+  if (i >= 0 && S) { var k = 0; S.p.forEach(function (p) { p.forEach(function (x) { if (k++ === i) s = x; }); }); }
+  $('rtr').textContent = s ? s[2] : t('hint');
+  $('rtr').classList.toggle('hint', !s);
+  var el = RD.els[i]; if (!el) return;
+  el.classList.add('on');
+  if (Date.now() > RD.hold && !document.body.classList.contains('notext')) {
+    var b = $('rb'), y = el.offsetTop - b.clientHeight * 0.32;
+    if (Math.abs(b.scrollTop - y) > 4) { try { b.scrollTo({ top: y, behavior: RM ? 'auto' : 'smooth' }); } catch (e) { b.scrollTop = y; } }
+  }
+}
+['wheel', 'touchstart'].forEach(function (ev) { $('rb').addEventListener(ev, function () { RD.hold = Date.now() + 6000; wordPop(null); }, { passive: true }); });
+$('rb').addEventListener('click', function (e) {
+  var w = e.target.closest('.w'), s = e.target.closest('.s');
+  if (w) { e.stopPropagation(); wordPop(w); return; }
+  wordPop(null);
+  if (!s || !isStory(CUR)) return;
+  var at = RD.ts[+s.getAttribute('data-i')] || 0; RD.hold = 0; begin();
+  if (A.getAttribute('src') && isFinite(A.duration)) { A.currentTime = at; if (A.paused) play(); }
+  else playItem(CUR, at);
+});
+function wordPop(w) {
+  var p = $('wpop');
+  if (!w || !TXT || !isStory(CUR)) { p.hidden = true; return; }
+  var W = (TXT[CUR.ep].w || [])[+w.getAttribute('data-w')]; if (!W) { p.hidden = true; return; }
+  p.innerHTML = '<b>' + esc(W[0]) + '</b><span>' + esc(W[1]) + '</span>' + (W[2] ? '<span class="bnm" lang="bn">' + esc(W[2]) + '</span>' : '');
+  p.hidden = false;
+  var r = w.getBoundingClientRect(), pw = p.offsetWidth, ph = p.offsetHeight;
+  var x = clamp(r.left + r.width / 2 - pw / 2, 10, window.innerWidth - pw - 10), y = r.top - ph - 10;
+  if (y < 64) y = r.bottom + 10;
+  p.style.left = x + 'px'; p.style.top = y + 'px';
+}
+$('rb').addEventListener('scroll', function () { if (!$('wpop').hidden && Date.now() < RD.hold) wordPop(null); }, { passive: true });
+function textShow(on) { SET.txt = on; LS.set('txt', on); document.body.classList.toggle('notext', !on); $('tTxt').classList.toggle('on', on); $('tTxt').setAttribute('aria-pressed', on ? 'true' : 'false'); if (on) { RD.hold = 0; syncText(true); } else wordPop(null); }
+$('tTxt').addEventListener('click', function () { textShow(!SET.txt); });
+
+// ---------- story settings: speed, translation, background music ----------
+var MUS = ['stories/music/m1.mp3', 'stories/music/m2.mp3', 'stories/music/m3.mp3', 'stories/music/m4.mp3', 'stories/music/m5.mp3', 'stories/music/m6.mp3', 'stories/music/m7.mp3', 'stories/music/m8.mp3'];
+var M = new Audio(); M.preload = 'none';
+var MUSOK = (function () { try { M.volume = 0.5; return Math.abs(M.volume - 0.5) < 0.01; } catch (e) { return false; } })(); M.volume = 0;
+var MG = { g: 0, k: -1, fresh: true };
+function musNew() { MG.fresh = true; }
+function musPick() { var k = Math.floor(Math.random() * MUS.length); if (MUS.length > 1 && k === MG.k) k = (k + 1) % MUS.length; MG.k = k; M.src = MUS[k]; }
+M.addEventListener('ended', function () { musPick(); M.play().catch(function () {}); });
+function musTick(dt) {
+  if (!MUSOK) return;
+  var want = SET.mus && MODE === 'stories' && isStory(CUR) && started && !A.paused && !!A.getAttribute('src') && !A.seeking ? 1 : 0;
+  if (want && MG.fresh) { MG.fresh = false; MG.g = 0; musPick(); }
+  if (want && M.paused && M.getAttribute('src')) M.play().catch(function () {});
+  MG.g = want ? Math.min(1, MG.g + dt / 3.5) : Math.max(0, MG.g - dt / 1.2);
+  var v = clamp(vol * SET.mv * 0.45 * MG.g * MG.g, 0, 1); if (Math.abs(M.volume - v) > 0.002) M.volume = v;
+  if (!want && MG.g === 0 && !M.paused) M.pause();
+}
+var RATES = [0.75, 0.9, 1, 1.1, 1.25];
+function popBuild() {
+  var p = $('pop');
+  p.innerHTML = '<div class="prow"><span>' + esc(t('speed')) + '</span><div class="seg">' + RATES.map(function (r) { return '<button data-r="' + r + '" class="' + (SET.rate === r ? 'on' : '') + '">' + String(r).replace('.', lang === 'de' ? ',' : '.') + '×</button>'; }).join('') + '</div></div>' +
+    '<div class="prow"><span>' + esc(t('trans')) + '<small>' + esc(t('transS')) + '</small></span><button class="sw' + (SET.tr ? ' on' : '') + '" data-k="tr" role="switch" aria-checked="' + SET.tr + '"></button></div>' +
+    (MUSOK ? '<div class="prow"><span>' + esc(t('music')) + '</span><button class="sw' + (SET.mus ? ' on' : '') + '" data-k="mus" role="switch" aria-checked="' + SET.mus + '"></button></div><div class="prow"><span class="vs">' + esc(t('musicV')) + '</span><input type="range" min="5" max="100" value="' + Math.round(SET.mv * 100) + '" id="mv" aria-label="' + esc(t('musicV')) + '"' + (SET.mus ? '' : ' disabled') + '></div>' : '');
+  p.querySelectorAll('[data-r]').forEach(function (b) { b.onclick = function () { SET.rate = +b.getAttribute('data-r'); LS.set('rate', SET.rate); if (isStory(CUR)) { A.defaultPlaybackRate = A.playbackRate = SET.rate; } popBuild(); }; });
+  p.querySelectorAll('.sw').forEach(function (b) { b.onclick = function () { var k = b.getAttribute('data-k'); SET[k] = !SET[k]; LS.set(k, SET[k]); popBuild(); applyTr(); }; });
+  var mv = p.querySelector('#mv'); if (mv) mv.oninput = function () { SET.mv = mv.value / 100; LS.set('mv', SET.mv); };
+}
+function applyTr() { document.body.classList.toggle('notr', !SET.tr); }
+function popOpen(on) { $('pop').hidden = !on; $('tSet').setAttribute('aria-expanded', on ? 'true' : 'false'); if (on) popBuild(); }
+$('tSet').addEventListener('click', function (e) { e.stopPropagation(); popOpen($('pop').hidden); });
+document.addEventListener('pointerdown', function (e) {
+  if (!$('pop').hidden && !$('pop').contains(e.target) && !$('tSet').contains(e.target)) popOpen(false);
+  if (!$('wpop').hidden && !$('wpop').contains(e.target) && !e.target.closest('.w')) wordPop(null);
+});
+function heroSize() { var h = $('hero').offsetHeight; if (h) document.documentElement.style.setProperty('--heroH', h + 'px'); }
+
 function modal(title, ps) {
   var bg = document.createElement('div'); bg.className = 'mbg';
   bg.innerHTML = '<div class="mbox glass" role="dialog" aria-modal="true"><button class="ib x" aria-label="close"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></button><h3>' + esc(title) + '</h3>' + ps.map(function (p) { return '<p>' + esc(p) + '</p>'; }).join('') + '<a class="go" href="https://germalingo.com" target="_blank" rel="noopener">germalingo.com</a></div>';
@@ -650,12 +865,17 @@ $('fContact').onclick = function (e) { e.preventDefault(); modal(t('contact'), [
 function texts() {
   document.documentElement.lang = lang;
   document.querySelectorAll('.lang button').forEach(function (b) { b.classList.toggle('on', b.getAttribute('data-l') === lang); });
-  $('hList').textContent = t('list'); $('carTxt').textContent = t('car');
+  $('carTxt').textContent = t('car');
   $('fAbout').textContent = t('about'); $('fContact').textContent = t('contact');
+  $('cMusic').textContent = t('chMusic'); $('cStories').textContent = t('stories');
+  $('tTxtL').textContent = t('text'); $('tSet').setAttribute('aria-label', t('settings')); $('pv').setAttribute('aria-label', t('prev'));
+  if (!$('pop').hidden) popBuild();
   if (PL) list(); else render();
+  if (MODE === 'stories') syncText(true);
   if (ST) applyState(true);
 }
 document.querySelectorAll('.lang button').forEach(function (b) { b.onclick = function () { lang = b.getAttribute('data-l'); LS.set('lang', lang); texts(); media(); }; });
+document.body.classList.toggle('st', MODE === 'stories'); textShow(SET.txt); applyTr();
 
 // gentle parallax with the mouse or the tilt of the phone
 (function () {
@@ -671,7 +891,7 @@ var last = performance.now();
 function frame(now) {
   var dt = Math.min(0.05, (now - last) / 1000); last = now;
   if (FADE) paint();
-  drawFx(now, dt); drawLife(now, dt);
+  drawFx(now, dt); drawLife(now, dt); musTick(dt); syncText();
   requestAnimationFrame(frame);
 }
 window.addEventListener('resize', resize);
@@ -683,7 +903,11 @@ fetch('playlist.json', { cache: 'no-cache' }).then(function (r) { return r.json(
   PL = j; PL.talkEvery = +PL.talkEvery || 0;
   SONGS = (j.items || []).filter(function (x) { return (x.type || 'song') === 'song' && x.file; });
   TALKS = (j.items || []).filter(function (x) { return x.type === 'talk' && x.file && !x.first; });
-  refill(); list();
+  STORIES = (j.stories || []).filter(function (x) { return x.file && x.ep; });
+  CHAPS = j.storyChapters || [];
+  refill();
+  if (MODE === 'stories') { CUR = curStory(); ensureText(); textFor(CUR); }
+  list(); media();
 }).catch(function () { setMsg(t('errPl')); });
-window.GR = { state: function () { return ST; }, scene: function () { return SCN; }, preview: function (ms) { PREVIEW = ms; applyState(true); }, flocks: function () { return { flocks: FLOCKS.length, kites: KITES.length, bats: BATS.length, flies: FLIES.length }; }, spawn: spawn };
+window.GR = { music: function () { return { src: M.src, paused: M.paused, vol: M.volume, ok: MUSOK }; }, state: function () { return ST; }, scene: function () { return SCN; }, preview: function (ms) { PREVIEW = ms; applyState(true); }, flocks: function () { return { flocks: FLOCKS.length, kites: KITES.length, bats: BATS.length, flies: FLIES.length }; }, spawn: spawn };
 })();
